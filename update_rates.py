@@ -34,14 +34,14 @@ def parse(body):
         get(key, pattern, sections[0])
     for key, pattern in {"delhi_honey":"Honey","delhi_local":"Local","copper_armature":"Armature"}.items():
         get(key, pattern, sections[1])
-    for key, pattern in {"mcx_copper":"Copper","mcx_zinc":"Zinc","lme_3m":r"(?:📊\s*)?LME\s*3M","usd_inr":r"(?:💰\s*)?\$\s*/\s*₹"}.items():
+    for key, pattern in {"mcx_copper":"Copper","mcx_zinc":"Zinc","usd_inr":r"(?:💰\s*)?\$\s*/\s*₹"}.items():
         get(key, pattern, sections[2])
     disclaimer = re.search(r"(?is)Disclaimer\s*:\s*(.+)$", body)
     terms = [line.strip().lstrip("#").strip() for line in disclaimer[1].splitlines() if line.strip()] if disclaimer else []
     if not terms or not re.search(r"GST\s+Extra", body, re.I):
         raise ValueError("Missing GST or disclaimer")
     source = re.search(r"(?im)^\s*Source\s*:\s*([^\n]+)", body)
-    return dict(status="updated",date=stamp.date().isoformat(),time=stamp.strftime("%H:%M"),timezone="Asia/Kolkata",currency="INR",unit="kg",gst_extra=True,rates=rates,indicators=indicators,units={"lme_3m":"not specified in bulletin","usd_inr":"INR per USD"},market_source=source[1].strip() if source else None,terms_and_conditions=terms,original_message=body,source="https://t.me/brassb2b")
+    return dict(status="updated",date=stamp.date().isoformat(),time=stamp.strftime("%H:%M"),timezone="Asia/Kolkata",currency="INR",unit="kg",gst_extra=True,rates=rates,indicators=indicators,units={"usd_inr":"INR per USD"},market_source=source[1].strip() if source else None,terms_and_conditions=terms,original_message=body,source="https://t.me/brassb2b")
 
 def main():
     url = "https://t.me/s/brassb2b"
