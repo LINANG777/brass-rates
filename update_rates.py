@@ -5,7 +5,7 @@ from html import unescape
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 
-def parse(body):
+def parse(body, historical=False):
     body = body.replace("\xa0", " ")
     date = re.search(r"\b(\d{1,2})[./-](\d{1,2})[./-](\d{4})\b", body)
     time = re.search(r"\b(\d{1,2}:\d{2})\s*(AM|PM)\b", body, re.I)
@@ -13,12 +13,14 @@ def parse(body):
         raise ValueError("Missing bulletin date/time")
     stamp = datetime.strptime(".".join(date.groups())+" "+time[1]+" "+time[2].upper(), "%d.%m.%Y %I:%M %p")
     sections = re.split(r"(?im)^\s*📌\s*(?:Delhi|MCX)\b[^\n]*", body)
-    if len(sections) != 3:
+    if len(sections) != 3 and not historical:
         raise ValueError("Missing Delhi or MCX")
     rates, indicators = {}, {}
     def get(key, pattern, section):
         m = re.search(r"(?im)^\s*"+pattern+r"\s*:\s*([\d,]+(?:\.\d+)?)([^\n]*)", section)
         if not m:
+            if historical:
+                return
             raise ValueError("Missing "+key)
         value = float(m[1].replace(",", ""))
         if value <= 0:
@@ -33,16 +35,19 @@ def parse(body):
         "zinc_99_95":r"Zinc\s+99\.95"
     }.items():
         get(key, pattern, sections[0])
-    for key, pattern in {"delhi_honey":"Honey","delhi_local":"Local","copper_armature":"Armature"}.items():
-        get(key, pattern, sections[1])
-    for key, pattern in {"mcx_copper":"Copper","mcx_zinc":"Zinc","usd_inr":r"(?:💰\s*)?\$\s*/\s*₹"}.items():
-        get(key, pattern, sections[2])
+    if not historical or len(sections) == 3:
+        for key, pattern in {"delhi_honey":"Honey","delhi_local":"Local","copper_armature":"Armature"}.items():
+            get(key, pattern, sections[1])
+        for key, pattern in {"mcx_copper":"Copper","mcx_zinc":"Zinc","usd_inr":r"(?:💰\s*)?\$\s*/\s*₹"}.items():
+            get(key, pattern, sections[2])
     disclaimer = re.search(r"(?is)Disclaimer\s*:\s*(.+)$", body)
     terms = [line.strip().lstrip("#").strip() for line in disclaimer[1].splitlines() if line.strip()] if disclaimer else []
-    if not terms or not re.search(r"GST\s+Extra", body, re.I):
+    if not all(k in rates for k in ("honey_gulf","honey_europe_uk","brass_vilayati_local")):
+        raise ValueError("Missing Jamnagar brass rates")
+    if not historical and (not terms or not re.search(r"GST\s+Extra", body, re.I)):
         raise ValueError("Missing GST or disclaimer")
     source = re.search(r"(?im)^\s*Source\s*:\s*([^\n]+)", body)
-    return dict(status="updated",date=stamp.date().isoformat(),time=stamp.strftime("%H:%M"),timezone="Asia/Kolkata",currency="INR",unit="kg",gst_extra=True,rates=rates,indicators=indicators,units={"usd_inr":"INR per USD"},market_source=source[1].strip() if source else None,terms_and_conditions=[re.sub(r"(?i)brass\s*b2b(?:\s+rate\s+bulletin)?", "", t).strip() for t in terms])
+    return dict(status="updated",date=stamp.date().isoformat(),time=stamp.strftime("%H:%M"),timezone="Asia/Kolkata",currency="INR",unit="kg",gst_extra=bool(re.search(r"GST\s+Extra",body,re.I)) if not historical else (True if re.search(r"GST\s+Extra",body,re.I) else None),rates=rates,indicators=indicators,units={"usd_inr":"INR per USD"},market_source=source[1].strip() if source else None,terms_and_conditions=[re.sub(r"(?i)brass\s*b2b(?:\s+rate\s+bulletin)?", "", t).strip() for t in terms])
 
 
 def parse_delhi(body):
@@ -135,14 +140,14 @@ def main():
         cutoff = today.replace(year=today.year-5).isoformat()
     except ValueError:
         cutoff = today.replace(year=today.year-5, day=28).isoformat()
-    backfill = not old.get("history_recovery_v2_complete", False)
+    backfill = not old.get("history_recovery_v3_complete", False)
     scan_cutoff = cutoff if backfill else (today-timedelta(days=29)).isoformat()
     keys = ("date","time","rates","indicators","terms_and_conditions","market_source","gst_extra")
     def clean(record):
         return {k:record[k] for k in keys if k in record}
     history = {}
     for record in old.get("history", []) + [old]:
-        if record.get("date") and record.get("time") and len(record.get("rates",{})) == 11:
+        if record.get("date") and record.get("time") and all(k in record.get("rates",{}) for k in ("honey_gulf","honey_europe_uk","brass_vilayati_local")):
             history[(record["date"],record["time"])] = clean(record)
     cursor = None
     backfill_complete = False
@@ -163,9 +168,16 @@ def main():
             try:
                 new = parse(body)
             except ValueError as exc:
-                if re.search(r"Brass\s+Vil|Honey\s+Gulf", body, re.I):
-                    print(f"::warning::Bulletin parse failed: {exc}")
-                continue
+                try:
+                    new = parse(body, historical=True)
+                    if new["date"] >= "2026-05-05":
+                        raise ValueError("Incomplete current-format bulletin")
+                except ValueError:
+                    new = None
+                if new is None:
+                    if re.search(r"Brass\s+Vil|Honey\s+Gulf", body, re.I):
+                        print(f"::warning::Bulletin parse failed: {exc}")
+                    continue
             dates.append(new["date"])
             if cutoff <= new["date"] <= today.isoformat():
                 history[(new["date"],new["time"])] = clean(new)
