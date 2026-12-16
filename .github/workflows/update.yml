@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - '.github/workflows/update.yml'
+      - 'update_rates.py'
 permissions:
   contents: write
   pages: write
