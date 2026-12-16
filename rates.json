@@ -45,6 +45,7 @@
   "history_days": 1827,
   "history_years": 5,
   "history_backfill_complete": true,
+  "history_recovery_v2_complete": true,
   "history": [
     {
       "date": "2026-05-05",
@@ -6925,5 +6926,5 @@
       "gst_extra": true
     }
   ],
-  "updated_at": "2026-12-16T05:35:41.415078+00:00"
+  "updated_at": "2026-12-16T10:31:03.011696+00:00"
 }
