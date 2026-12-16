@@ -49,7 +49,11 @@ def main():
     path = Path("rates.json")
     old = json.loads(path.read_text())
     today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
-    cutoff = (today-timedelta(days=29)).isoformat()
+    try:
+        cutoff = today.replace(year=today.year-5).isoformat()
+    except ValueError:
+        cutoff = today.replace(year=today.year-5, day=28).isoformat()
+    scan_cutoff = (today-timedelta(days=29)).isoformat()
     keys = ("date","time","rates","indicators","terms_and_conditions","market_source","gst_extra")
     def clean(record):
         return {k:record[k] for k in keys if k in record}
@@ -82,7 +86,7 @@ def main():
             if cutoff <= new["date"] <= today.isoformat():
                 history[(new["date"],new["time"])] = clean(new)
         ids = [int(x) for x in re.findall(r'data-post="[^"]+/(\d+)"',html)]
-        if not ids or (dates and min(dates)<cutoff):
+        if not ids or (dates and min(dates)<scan_cutoff):
             break
         next_cursor = min(ids)
         if cursor is not None and next_cursor >= cursor:
@@ -95,7 +99,7 @@ def main():
         print(f"::warning::No complete bulletin for today; latest available date: {records[-1]['date']}")
     else:
         print(f"Latest bulletin: {records[-1]['date']} {records[-1]['time']} IST")
-    result = dict(records[-1],status="updated",timezone="Asia/Kolkata",currency="INR",unit="kg",units={"usd_inr":"INR per USD"},history_days=30,history=records)
+    result = dict(records[-1],status="updated",timezone="Asia/Kolkata",currency="INR",unit="kg",units={"usd_inr":"INR per USD"},history_days=(today-datetime.fromisoformat(cutoff).date()).days+1,history_years=5,history=records)
     if any("brassb2b" in json.dumps(v).lower() for v in result.values()):
         raise SystemExit("Branding detected; refusing publication")
     if all(old.get(k)==v for k,v in result.items()) and set(old)==set(result)|{"updated_at"}:
