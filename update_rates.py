@@ -2,7 +2,8 @@ import json, re
 from pathlib import Path
 from urllib.request import Request, urlopen
 from html import unescape
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 
 def parse(body):
     body = body.replace("\xa0", " ")
@@ -41,28 +42,53 @@ def parse(body):
     if not terms or not re.search(r"GST\s+Extra", body, re.I):
         raise ValueError("Missing GST or disclaimer")
     source = re.search(r"(?im)^\s*Source\s*:\s*([^\n]+)", body)
-    return dict(status="updated",date=stamp.date().isoformat(),time=stamp.strftime("%H:%M"),timezone="Asia/Kolkata",currency="INR",unit="kg",gst_extra=True,rates=rates,indicators=indicators,units={"usd_inr":"INR per USD"},market_source=source[1].strip() if source else None,terms_and_conditions=terms,original_message=body,source="https://t.me/brassb2b")
+    return dict(status="updated",date=stamp.date().isoformat(),time=stamp.strftime("%H:%M"),timezone="Asia/Kolkata",currency="INR",unit="kg",gst_extra=True,rates=rates,indicators=indicators,units={"usd_inr":"INR per USD"},market_source=source[1].strip() if source else None,terms_and_conditions=[re.sub(r"(?i)brass\s*b2b(?:\s+rate\s+bulletin)?", "", t).strip() for t in terms])
 
 def main():
     url = "https://t.me/s/brassb2b"
-    html = urlopen(Request(url, headers={"User-Agent":"Mozilla/5.0"}), timeout=30).read().decode()
-    posts = re.findall(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', html, re.S)
     path = Path("rates.json")
     old = json.loads(path.read_text())
-    for post in reversed(posts):
-        body = unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", "\n", post)))
-        try:
-            new = parse(body)
-        except ValueError:
-            continue
-        if (new["date"],new["time"]) < (old.get("date") or "",old.get("time") or ""):
-            continue
-        if all(old.get(k)==v for k,v in new.items()):
-            return
-        new["updated_at"] = datetime.now(timezone.utc).isoformat()
-        path.write_text(json.dumps(new, indent=2, ensure_ascii=False)+"\n")
+    today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
+    cutoff = (today-timedelta(days=29)).isoformat()
+    keys = ("date","time","rates","indicators","terms_and_conditions","market_source","gst_extra")
+    def clean(record):
+        return {k:record[k] for k in keys if k in record}
+    history = {}
+    for record in old.get("history", []) + [old]:
+        if record.get("date") and record.get("time") and len(record.get("rates",{})) == 11:
+            history[(record["date"],record["time"])] = clean(record)
+    cursor = None
+    for _ in range(60):
+        page = url + ("?before="+str(cursor) if cursor else "")
+        html = urlopen(Request(page, headers={"User-Agent":"Mozilla/5.0"}), timeout=30).read().decode()
+        posts = re.findall(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', html, re.S)
+        dates = []
+        for post in posts:
+            body = unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", "\n", post)))
+            try:
+                new = parse(body)
+            except ValueError:
+                continue
+            dates.append(new["date"])
+            if cutoff <= new["date"] <= today.isoformat():
+                history[(new["date"],new["time"])] = clean(new)
+        ids = [int(x) for x in re.findall(r'data-post="[^"]+/(\d+)"',html)]
+        if not ids or (dates and min(dates)<cutoff):
+            break
+        next_cursor = min(ids)
+        if cursor is not None and next_cursor >= cursor:
+            break
+        cursor = next_cursor
+    records = [v for k,v in sorted(history.items()) if cutoff <= k[0] <= today.isoformat()]
+    if not records:
+        raise SystemExit("No complete recent bulletin; existing data preserved")
+    result = dict(records[-1],status="updated",timezone="Asia/Kolkata",currency="INR",unit="kg",units={"usd_inr":"INR per USD"},history_days=30,history=records)
+    if any("brassb2b" in json.dumps(v).lower() for v in result.values()):
+        raise SystemExit("Branding detected; refusing publication")
+    if all(old.get(k)==v for k,v in result.items()) and set(old)==set(result)|{"updated_at"}:
         return
-    raise SystemExit("No complete bulletin found; existing JSON preserved")
+    result["updated_at"] = datetime.now(timezone.utc).isoformat()
+    path.write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n")
 
 if __name__ == "__main__":
     main()
