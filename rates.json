@@ -44,7 +44,5708 @@
   },
   "history_days": 1827,
   "history_years": 5,
+  "history_backfill_complete": true,
   "history": [
+    {
+      "date": "2026-05-05",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 795.0,
+        "honey_europe_uk": 800.0,
+        "brass_vilayati_local": 764.0,
+        "zinc_plant_pass": 320.0,
+        "zinc_99_95": 353.0,
+        "delhi_honey": 782.0,
+        "delhi_local": 737.0,
+        "copper_armature": 1142.0,
+        "mcx_copper": 1279.0,
+        "mcx_zinc": 343.5,
+        "usd_inr": 95.35
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 800.0,
+        "honey_europe_uk": 806.0,
+        "brass_vilayati_local": 769.0,
+        "zinc_plant_pass": 321.0,
+        "zinc_99_95": 358.0,
+        "delhi_honey": 783.0,
+        "delhi_local": 738.0,
+        "copper_armature": 1148.0,
+        "mcx_copper": 1299.25,
+        "mcx_zinc": 348.75,
+        "usd_inr": 95.05
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-07",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 801.0,
+        "honey_europe_uk": 807.0,
+        "brass_vilayati_local": 769.0,
+        "zinc_plant_pass": 321.0,
+        "zinc_99_95": 358.0,
+        "delhi_honey": 786.0,
+        "delhi_local": 741.0,
+        "copper_armature": 1158.0,
+        "mcx_copper": 1311.0,
+        "mcx_zinc": 346.75,
+        "usd_inr": 94.85
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 806.0,
+        "honey_europe_uk": 812.0,
+        "brass_vilayati_local": 774.0,
+        "zinc_plant_pass": 324.0,
+        "zinc_99_95": 359.0,
+        "delhi_honey": 790.0,
+        "delhi_local": 745.0,
+        "copper_armature": 1172.0,
+        "mcx_copper": 1325.4,
+        "mcx_zinc": 348.4,
+        "usd_inr": 94.45
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-10",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 806.0,
+        "honey_europe_uk": 812.0,
+        "brass_vilayati_local": 774.0,
+        "zinc_plant_pass": 324.0,
+        "zinc_99_95": 359.0,
+        "delhi_honey": 799.0,
+        "delhi_local": 750.0,
+        "copper_armature": 1172.0,
+        "mcx_copper": 1325.4,
+        "mcx_zinc": 348.4,
+        "usd_inr": 94.45
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 812.0,
+        "honey_europe_uk": 816.0,
+        "brass_vilayati_local": 780.0,
+        "zinc_plant_pass": 325.0,
+        "zinc_99_95": 359.0,
+        "delhi_honey": 802.0,
+        "delhi_local": 753.0,
+        "copper_armature": 1174.0,
+        "mcx_copper": 1336.0,
+        "mcx_zinc": 349.25,
+        "usd_inr": 95.1
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 822.0,
+        "honey_europe_uk": 826.0,
+        "brass_vilayati_local": 790.0,
+        "zinc_plant_pass": 327.0,
+        "zinc_99_95": 365.0,
+        "delhi_honey": 807.0,
+        "delhi_local": 758.0,
+        "copper_armature": 1202.0,
+        "mcx_copper": 1376.5,
+        "mcx_zinc": 357.75,
+        "usd_inr": 95.5
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 830.0,
+        "honey_europe_uk": 835.0,
+        "brass_vilayati_local": 798.0,
+        "zinc_plant_pass": 329.0,
+        "zinc_99_95": 370.0,
+        "delhi_honey": 809.0,
+        "delhi_local": 760.0,
+        "copper_armature": 1208.0,
+        "mcx_copper": 1404.5,
+        "mcx_zinc": 364.0,
+        "usd_inr": 95.65
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-14",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 830.0,
+        "honey_europe_uk": 835.0,
+        "brass_vilayati_local": 798.0,
+        "zinc_plant_pass": 330.0,
+        "zinc_99_95": 370.0,
+        "delhi_honey": 815.0,
+        "delhi_local": 766.0,
+        "copper_armature": 1216.0,
+        "mcx_copper": 1389.75,
+        "mcx_zinc": 365.25,
+        "usd_inr": 95.83
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 820.0,
+        "honey_europe_uk": 825.0,
+        "brass_vilayati_local": 792.0,
+        "zinc_plant_pass": 330.0,
+        "zinc_99_95": 370.0,
+        "delhi_honey": 815.0,
+        "delhi_local": 766.0,
+        "copper_armature": 1192.0,
+        "mcx_copper": 1340.1,
+        "mcx_zinc": 362.85,
+        "usd_inr": 95.96
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-17",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 820.0,
+        "honey_europe_uk": 825.0,
+        "brass_vilayati_local": 792.0,
+        "zinc_plant_pass": 330.0,
+        "zinc_99_95": 370.0,
+        "delhi_honey": 817.0,
+        "delhi_local": 768.0,
+        "copper_armature": 1212.0,
+        "mcx_copper": 1340.1,
+        "mcx_zinc": 362.85,
+        "usd_inr": 95.96
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-18",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 820.0,
+        "honey_europe_uk": 825.0,
+        "brass_vilayati_local": 792.0,
+        "zinc_plant_pass": 330.0,
+        "zinc_99_95": 370.0,
+        "delhi_honey": 815.0,
+        "delhi_local": 766.0,
+        "copper_armature": 1200.0,
+        "mcx_copper": 1333.0,
+        "mcx_zinc": 361.5,
+        "usd_inr": 96.27
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-19",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 820.0,
+        "honey_europe_uk": 825.0,
+        "brass_vilayati_local": 792.0,
+        "zinc_plant_pass": 330.0,
+        "zinc_99_95": 370.0,
+        "delhi_honey": 815.0,
+        "delhi_local": 766.0,
+        "copper_armature": 1202.0,
+        "mcx_copper": 1341.25,
+        "mcx_zinc": 365.0,
+        "usd_inr": 96.35
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-20",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 820.0,
+        "honey_europe_uk": 825.0,
+        "brass_vilayati_local": 792.0,
+        "zinc_plant_pass": 331.0,
+        "zinc_99_95": 373.0,
+        "delhi_honey": 815.0,
+        "delhi_local": 766.0,
+        "copper_armature": 1204.0,
+        "mcx_copper": 1332.75,
+        "mcx_zinc": 366.5,
+        "usd_inr": 96.9
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 825.0,
+        "honey_europe_uk": 830.0,
+        "brass_vilayati_local": 794.0,
+        "zinc_plant_pass": 333.0,
+        "zinc_99_95": 379.0,
+        "delhi_honey": 815.0,
+        "delhi_local": 766.0,
+        "copper_armature": 1212.0,
+        "mcx_copper": 1349.25,
+        "mcx_zinc": 371.5,
+        "usd_inr": 96.2
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-23",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 826.0,
+        "honey_europe_uk": 831.0,
+        "brass_vilayati_local": 795.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 818.0,
+        "delhi_local": 769.0,
+        "copper_armature": 1222.0,
+        "mcx_copper": 1344.3,
+        "mcx_zinc": 370.25,
+        "usd_inr": 95.69
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-24",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 826.0,
+        "honey_europe_uk": 831.0,
+        "brass_vilayati_local": 795.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 820.0,
+        "delhi_local": 771.0,
+        "copper_armature": 1228.0,
+        "mcx_copper": 1344.3,
+        "mcx_zinc": 370.25,
+        "usd_inr": 95.69
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 826.0,
+        "honey_europe_uk": 831.0,
+        "brass_vilayati_local": 795.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 822.0,
+        "delhi_local": 773.0,
+        "copper_armature": 1242.0,
+        "mcx_copper": 1348.0,
+        "mcx_zinc": 371.5,
+        "usd_inr": 95.35
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 828.0,
+        "honey_europe_uk": 833.0,
+        "brass_vilayati_local": 796.0,
+        "zinc_plant_pass": 336.0,
+        "zinc_99_95": 382.0,
+        "delhi_honey": 822.0,
+        "delhi_local": 773.0,
+        "copper_armature": 1242.0,
+        "mcx_copper": 1340.0,
+        "mcx_zinc": 372.75,
+        "usd_inr": 95.35
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": ". +/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 830.0,
+        "honey_europe_uk": 835.0,
+        "brass_vilayati_local": 798.0,
+        "zinc_plant_pass": 336.0,
+        "zinc_99_95": 382.0,
+        "delhi_honey": 822.0,
+        "delhi_local": 773.0,
+        "copper_armature": 1242.0,
+        "mcx_copper": 1337.25,
+        "mcx_zinc": 376.0,
+        "usd_inr": 95.75
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 830.0,
+        "honey_europe_uk": 835.0,
+        "brass_vilayati_local": 798.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 822.0,
+        "delhi_local": 773.0,
+        "copper_armature": 1242.0,
+        "mcx_copper": 1348.85,
+        "mcx_zinc": 364.7,
+        "usd_inr": 95.05
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-05-31",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 830.0,
+        "honey_europe_uk": 835.0,
+        "brass_vilayati_local": 798.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 822.0,
+        "delhi_local": 773.0,
+        "copper_armature": 1242.0,
+        "mcx_copper": 1348.85,
+        "mcx_zinc": 364.7,
+        "usd_inr": 95.05
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 830.0,
+        "honey_europe_uk": 835.0,
+        "brass_vilayati_local": 798.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 822.0,
+        "delhi_local": 773.0,
+        "copper_armature": 1242.0,
+        "mcx_copper": 1354.75,
+        "mcx_zinc": 365.25,
+        "usd_inr": 94.8
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 835.0,
+        "honey_europe_uk": 840.0,
+        "brass_vilayati_local": 804.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1262.0,
+        "mcx_copper": 1368.25,
+        "mcx_zinc": 369.75,
+        "usd_inr": 95.15
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-03",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 840.0,
+        "honey_europe_uk": 845.0,
+        "brass_vilayati_local": 808.0,
+        "zinc_plant_pass": 338.0,
+        "zinc_99_95": 383.0,
+        "delhi_honey": 828.0,
+        "delhi_local": 779.0,
+        "copper_armature": 1282.0,
+        "mcx_copper": 1381.75,
+        "mcx_zinc": 375.5,
+        "usd_inr": 95.76
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-04",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 840.0,
+        "honey_europe_uk": 845.0,
+        "brass_vilayati_local": 808.0,
+        "zinc_plant_pass": 338.0,
+        "zinc_99_95": 386.0,
+        "delhi_honey": 829.0,
+        "delhi_local": 780.0,
+        "copper_armature": 1278.0,
+        "mcx_copper": 1368.0,
+        "mcx_zinc": 373.25,
+        "usd_inr": 95.65
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 835.0,
+        "honey_europe_uk": 840.0,
+        "brass_vilayati_local": 808.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 377.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1262.0,
+        "mcx_copper": 1334.95,
+        "mcx_zinc": 364.8,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-07",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 835.0,
+        "honey_europe_uk": 840.0,
+        "brass_vilayati_local": 808.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 377.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1260.0,
+        "mcx_copper": 1334.95,
+        "mcx_zinc": 364.8,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-08",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 835.0,
+        "honey_europe_uk": 840.0,
+        "brass_vilayati_local": 808.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 377.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1252.0,
+        "mcx_copper": 1325.5,
+        "mcx_zinc": 363.25,
+        "usd_inr": 95.3
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 839.0,
+        "honey_europe_uk": 844.0,
+        "brass_vilayati_local": 809.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 377.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1252.0,
+        "mcx_copper": 1338.25,
+        "mcx_zinc": 364.5,
+        "usd_inr": 95.6
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+ /-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-10",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 839.0,
+        "honey_europe_uk": 844.0,
+        "brass_vilayati_local": 809.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 375.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1256.0,
+        "mcx_copper": 1318.25,
+        "mcx_zinc": 363.25,
+        "usd_inr": 95.45
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+ /-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 837.0,
+        "honey_europe_uk": 842.0,
+        "brass_vilayati_local": 806.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 370.0,
+        "delhi_honey": 829.0,
+        "delhi_local": 780.0,
+        "copper_armature": 1246.0,
+        "mcx_copper": 1311.75,
+        "mcx_zinc": 358.5,
+        "usd_inr": 95.65
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 840.0,
+        "honey_europe_uk": 845.0,
+        "brass_vilayati_local": 811.0,
+        "zinc_plant_pass": 336.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1258.0,
+        "mcx_copper": 1335.0,
+        "mcx_zinc": 368.45,
+        "usd_inr": 95.1
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-14",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 840.0,
+        "honey_europe_uk": 845.0,
+        "brass_vilayati_local": 811.0,
+        "zinc_plant_pass": 336.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1258.0,
+        "mcx_copper": 1335.0,
+        "mcx_zinc": 368.45,
+        "usd_inr": 95.1
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-15",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 815.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1260.0,
+        "mcx_copper": 1346.5,
+        "mcx_zinc": 371.75,
+        "usd_inr": 94.55
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 815.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1256.0,
+        "mcx_copper": 1333.5,
+        "mcx_zinc": 368.0,
+        "usd_inr": 94.65
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-17",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 815.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1252.0,
+        "mcx_copper": 1336.75,
+        "mcx_zinc": 366.0,
+        "usd_inr": 94.49
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-18",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 815.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 380.0,
+        "delhi_honey": 830.0,
+        "delhi_local": 781.0,
+        "copper_armature": 1243.0,
+        "mcx_copper": 1366.5,
+        "mcx_zinc": 367.25,
+        "usd_inr": 94.45
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": ""
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-20",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 813.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 377.0,
+        "delhi_honey": 829.0,
+        "delhi_local": 780.0,
+        "copper_armature": 1227.0,
+        "mcx_copper": 1309.1,
+        "mcx_zinc": 366.15,
+        "usd_inr": 94.35
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": ""
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 813.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 377.0,
+        "delhi_honey": 829.0,
+        "delhi_local": 780.0,
+        "copper_armature": 1231.0,
+        "mcx_copper": 1309.1,
+        "mcx_zinc": 366.15,
+        "usd_inr": 94.35
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": ""
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 810.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 377.0,
+        "delhi_honey": 829.0,
+        "delhi_local": 780.0,
+        "copper_armature": 1231.0,
+        "mcx_copper": 1312.25,
+        "mcx_zinc": 367.25,
+        "usd_inr": 94.35
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": ""
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-23",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 849.0,
+        "brass_vilayati_local": 810.0,
+        "zinc_plant_pass": 337.0,
+        "zinc_99_95": 379.0,
+        "delhi_honey": 829.0,
+        "delhi_local": 780.0,
+        "copper_armature": 1228.0,
+        "mcx_copper": 1303.75,
+        "mcx_zinc": 367.75,
+        "usd_inr": 94.7
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-24",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 842.0,
+        "honey_europe_uk": 846.0,
+        "brass_vilayati_local": 806.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 375.0,
+        "delhi_honey": 828.0,
+        "delhi_local": 779.0,
+        "copper_armature": 1206.0,
+        "mcx_copper": 1269.25,
+        "mcx_zinc": 360.5,
+        "usd_inr": 94.9
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 836.0,
+        "honey_europe_uk": 841.0,
+        "brass_vilayati_local": 799.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 369.0,
+        "delhi_honey": 825.0,
+        "delhi_local": 776.0,
+        "copper_armature": 1192.0,
+        "mcx_copper": 1233.0,
+        "mcx_zinc": 354.75,
+        "usd_inr": 94.25
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 836.0,
+        "honey_europe_uk": 841.0,
+        "brass_vilayati_local": 799.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 369.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1202.0,
+        "mcx_copper": 1250.0,
+        "mcx_zinc": 356.85,
+        "usd_inr": 94.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-28",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 836.0,
+        "honey_europe_uk": 841.0,
+        "brass_vilayati_local": 799.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 369.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1202.0,
+        "mcx_copper": 1250.0,
+        "mcx_zinc": 356.85,
+        "usd_inr": 94.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-29",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 837.0,
+        "honey_europe_uk": 842.0,
+        "brass_vilayati_local": 799.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 369.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1192.0,
+        "mcx_copper": 1260.0,
+        "mcx_zinc": 358.3,
+        "usd_inr": 94.4
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "🔼",
+        "mcx_zinc": "🔼",
+        "usd_inr": ""
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-06-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 837.0,
+        "honey_europe_uk": 842.0,
+        "brass_vilayati_local": 799.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 369.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1202.0,
+        "mcx_copper": 1258.0,
+        "mcx_zinc": 358.75,
+        "usd_inr": 94.65
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "🔽",
+        "mcx_zinc": "🔼",
+        "usd_inr": "🔼"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 837.0,
+        "honey_europe_uk": 842.0,
+        "brass_vilayati_local": 799.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 369.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1202.0,
+        "mcx_copper": 1259.5,
+        "mcx_zinc": 362.0,
+        "usd_inr": 94.65
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 837.0,
+        "honey_europe_uk": 842.0,
+        "brass_vilayati_local": 799.0,
+        "zinc_plant_pass": 334.0,
+        "zinc_99_95": 369.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1202.0,
+        "mcx_copper": 1268.5,
+        "mcx_zinc": 360.0,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-04",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 838.0,
+        "honey_europe_uk": 843.0,
+        "brass_vilayati_local": 800.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 375.0,
+        "delhi_honey": 825.0,
+        "delhi_local": 776.0,
+        "copper_armature": 1202.0,
+        "mcx_copper": 1284.4,
+        "mcx_zinc": 366.9,
+        "usd_inr": 95.22
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-05",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 838.0,
+        "honey_europe_uk": 843.0,
+        "brass_vilayati_local": 800.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 375.0,
+        "delhi_honey": 825.0,
+        "delhi_local": 776.0,
+        "copper_armature": 1198.0,
+        "mcx_copper": 1284.4,
+        "mcx_zinc": 366.9,
+        "usd_inr": 95.22
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 839.0,
+        "honey_europe_uk": 844.0,
+        "brass_vilayati_local": 801.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 376.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1200.0,
+        "mcx_copper": 1285.0,
+        "mcx_zinc": 368.6,
+        "usd_inr": 95.32
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live"
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-07",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 839.0,
+        "honey_europe_uk": 844.0,
+        "brass_vilayati_local": 801.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 376.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1196.0,
+        "mcx_copper": 1280.0,
+        "mcx_zinc": 371.0,
+        "usd_inr": 95.32
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-08",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 840.0,
+        "honey_europe_uk": 845.0,
+        "brass_vilayati_local": 802.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 378.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1206.0,
+        "mcx_copper": 1277.0,
+        "mcx_zinc": 370.5,
+        "usd_inr": 95.05
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "m75⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 840.0,
+        "honey_europe_uk": 845.0,
+        "brass_vilayati_local": 802.0,
+        "zinc_plant_pass": 335.0,
+        "zinc_99_95": 378.0,
+        "delhi_honey": 824.0,
+        "delhi_local": 775.0,
+        "copper_armature": 1192.0,
+        "mcx_copper": 1265.75,
+        "mcx_zinc": 369.75,
+        "usd_inr": 95.5
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 807.0,
+        "zinc_plant_pass": 339.0,
+        "zinc_99_95": 384.0,
+        "delhi_honey": 827.0,
+        "delhi_local": 778.0,
+        "copper_armature": 1198.0,
+        "mcx_copper": 1293.5,
+        "mcx_zinc": 376.0,
+        "usd_inr": 95.35
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 807.0,
+        "zinc_plant_pass": 339.0,
+        "zinc_99_95": 384.0,
+        "delhi_honey": 827.0,
+        "delhi_local": 778.0,
+        "copper_armature": 1212.0,
+        "mcx_copper": 1293.5,
+        "mcx_zinc": 376.0,
+        "usd_inr": 95.35
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 807.0,
+        "zinc_plant_pass": 339.0,
+        "zinc_99_95": 384.0,
+        "delhi_honey": 827.0,
+        "delhi_local": 778.0,
+        "copper_armature": 1208.0,
+        "mcx_copper": 1286.75,
+        "mcx_zinc": 376.0,
+        "usd_inr": 95.75
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-14",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 845.0,
+        "honey_europe_uk": 850.0,
+        "brass_vilayati_local": 807.0,
+        "zinc_plant_pass": 340.0,
+        "zinc_99_95": 385.0,
+        "delhi_honey": 828.0,
+        "delhi_local": 779.0,
+        "copper_armature": 1220.0,
+        "mcx_copper": 1308.0,
+        "mcx_zinc": 376.0,
+        "usd_inr": 96.15
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-15",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 850.0,
+        "honey_europe_uk": 855.0,
+        "brass_vilayati_local": 812.0,
+        "zinc_plant_pass": 340.0,
+        "zinc_99_95": 388.0,
+        "delhi_honey": 831.0,
+        "delhi_local": 782.0,
+        "copper_armature": 1248.0,
+        "mcx_copper": 1316.75,
+        "mcx_zinc": 379.0,
+        "usd_inr": 96.15
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 851.0,
+        "honey_europe_uk": 856.0,
+        "brass_vilayati_local": 816.0,
+        "zinc_plant_pass": 340.0,
+        "zinc_99_95": 388.0,
+        "delhi_honey": 832.0,
+        "delhi_local": 783.0,
+        "copper_armature": 1244.0,
+        "mcx_copper": 1318.0,
+        "mcx_zinc": 376.25,
+        "usd_inr": 96.35
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-18",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 851.0,
+        "honey_europe_uk": 856.0,
+        "brass_vilayati_local": 816.0,
+        "zinc_plant_pass": 340.0,
+        "zinc_99_95": 386.0,
+        "delhi_honey": 832.0,
+        "delhi_local": 783.0,
+        "copper_armature": 1244.0,
+        "mcx_copper": 1303.7,
+        "mcx_zinc": 372.9,
+        "usd_inr": 96.28
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-19",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 851.0,
+        "honey_europe_uk": 856.0,
+        "brass_vilayati_local": 816.0,
+        "zinc_plant_pass": 340.0,
+        "zinc_99_95": 386.0,
+        "delhi_honey": 833.0,
+        "delhi_local": 784.0,
+        "copper_armature": 1248.0,
+        "mcx_copper": 1303.7,
+        "mcx_zinc": 372.9,
+        "usd_inr": 96.28
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-20",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 852.0,
+        "honey_europe_uk": 857.0,
+        "brass_vilayati_local": 818.0,
+        "zinc_plant_pass": 341.0,
+        "zinc_99_95": 386.0,
+        "delhi_honey": 834.0,
+        "delhi_local": 785.0,
+        "copper_armature": 1258.0,
+        "mcx_copper": 1308.0,
+        "mcx_zinc": 375.25,
+        "usd_inr": 96.45
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 855.0,
+        "honey_europe_uk": 860.0,
+        "brass_vilayati_local": 822.0,
+        "zinc_plant_pass": 341.0,
+        "zinc_99_95": 385.0,
+        "delhi_honey": 836.0,
+        "delhi_local": 787.0,
+        "copper_armature": 1268.0,
+        "mcx_copper": 1322.0,
+        "mcx_zinc": 374.75,
+        "usd_inr": 96.35
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 861.0,
+        "honey_europe_uk": 866.0,
+        "brass_vilayati_local": 827.0,
+        "zinc_plant_pass": 344.0,
+        "zinc_99_95": 388.0,
+        "delhi_honey": 839.0,
+        "delhi_local": 790.0,
+        "copper_armature": 1282.0,
+        "mcx_copper": 1335.5,
+        "mcx_zinc": 377.0,
+        "usd_inr": 96.45
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-23",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 862.0,
+        "honey_europe_uk": 867.0,
+        "brass_vilayati_local": 828.0,
+        "zinc_plant_pass": 346.0,
+        "zinc_99_95": 391.0,
+        "delhi_honey": 840.0,
+        "delhi_local": 791.0,
+        "copper_armature": 1292.0,
+        "mcx_copper": 1343.0,
+        "mcx_zinc": 386.0,
+        "usd_inr": 96.5
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 864.0,
+        "honey_europe_uk": 869.0,
+        "brass_vilayati_local": 830.0,
+        "zinc_plant_pass": 347.0,
+        "zinc_99_95": 394.0,
+        "delhi_honey": 843.0,
+        "delhi_local": 794.0,
+        "copper_armature": 1266.0,
+        "mcx_copper": 1320.4,
+        "mcx_zinc": 384.1,
+        "usd_inr": 96.56
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 864.0,
+        "honey_europe_uk": 869.0,
+        "brass_vilayati_local": 830.0,
+        "zinc_plant_pass": 347.0,
+        "zinc_99_95": 394.0,
+        "delhi_honey": 843.0,
+        "delhi_local": 794.0,
+        "copper_armature": 1272.0,
+        "mcx_copper": 1320.4,
+        "mcx_zinc": 384.1,
+        "usd_inr": 96.56
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 865.0,
+        "honey_europe_uk": 870.0,
+        "brass_vilayati_local": 830.0,
+        "zinc_plant_pass": 349.0,
+        "zinc_99_95": 395.0,
+        "delhi_honey": 843.0,
+        "delhi_local": 794.0,
+        "copper_armature": 1268.0,
+        "mcx_copper": 1321.5,
+        "mcx_zinc": 384.75,
+        "usd_inr": 96.25
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-28",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 866.0,
+        "honey_europe_uk": 871.0,
+        "brass_vilayati_local": 832.0,
+        "zinc_plant_pass": 349.0,
+        "zinc_99_95": 395.0,
+        "delhi_honey": 843.0,
+        "delhi_local": 794.0,
+        "copper_armature": 1268.0,
+        "mcx_copper": 1316.5,
+        "mcx_zinc": 382.75,
+        "usd_inr": 95.7
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-29",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 866.0,
+        "honey_europe_uk": 871.0,
+        "brass_vilayati_local": 832.0,
+        "zinc_plant_pass": 349.0,
+        "zinc_99_95": 395.0,
+        "delhi_honey": 844.0,
+        "delhi_local": 795.0,
+        "copper_armature": 1262.0,
+        "mcx_copper": 1306.25,
+        "mcx_zinc": 384.0,
+        "usd_inr": 95.75
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-07-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 867.0,
+        "honey_europe_uk": 872.0,
+        "brass_vilayati_local": 834.0,
+        "zinc_plant_pass": 349.0,
+        "zinc_99_95": 395.0,
+        "delhi_honey": 844.0,
+        "delhi_local": 796.0,
+        "copper_armature": 1266.0,
+        "mcx_copper": 1318.75,
+        "mcx_zinc": 384.0,
+        "usd_inr": 95.6
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 872.0,
+        "honey_europe_uk": 877.0,
+        "brass_vilayati_local": 839.0,
+        "zinc_plant_pass": 350.0,
+        "zinc_99_95": 397.0,
+        "delhi_honey": 857.0,
+        "delhi_local": 808.0,
+        "copper_armature": 1274.0,
+        "mcx_copper": 1341.35,
+        "mcx_zinc": 383.65,
+        "usd_inr": 95.4
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 872.0,
+        "honey_europe_uk": 877.0,
+        "brass_vilayati_local": 839.0,
+        "zinc_plant_pass": 350.0,
+        "zinc_99_95": 397.0,
+        "delhi_honey": 861.0,
+        "delhi_local": 812.0,
+        "copper_armature": 1270.0,
+        "mcx_copper": 1341.35,
+        "mcx_zinc": 383.65,
+        "usd_inr": 95.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-03",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 875.0,
+        "honey_europe_uk": 880.0,
+        "brass_vilayati_local": 845.0,
+        "zinc_plant_pass": 353.0,
+        "zinc_99_95": 398.0,
+        "delhi_honey": 867.0,
+        "delhi_local": 818.0,
+        "copper_armature": 1276.0,
+        "mcx_copper": 1346.0,
+        "mcx_zinc": 387.5,
+        "usd_inr": 95.4
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-04",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 880.0,
+        "honey_europe_uk": 885.0,
+        "brass_vilayati_local": 850.0,
+        "zinc_plant_pass": 354.0,
+        "zinc_99_95": 398.0,
+        "delhi_honey": 873.0,
+        "delhi_local": 824.0,
+        "copper_armature": 1282.0,
+        "mcx_copper": 1358.25,
+        "mcx_zinc": 388.5,
+        "usd_inr": 95.3
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-05",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 885.0,
+        "honey_europe_uk": 890.0,
+        "brass_vilayati_local": 855.0,
+        "zinc_plant_pass": 357.0,
+        "zinc_99_95": 398.0,
+        "delhi_honey": 877.0,
+        "delhi_local": 828.0,
+        "copper_armature": 1286.0,
+        "mcx_copper": 1365.75,
+        "mcx_zinc": 388.5,
+        "usd_inr": 95.05
+      },
+      "indicators": {
+        "honey_gulf": "+/",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 890.0,
+        "honey_europe_uk": 895.0,
+        "brass_vilayati_local": 860.0,
+        "zinc_plant_pass": 358.0,
+        "zinc_99_95": 400.0,
+        "delhi_honey": 892.0,
+        "delhi_local": 843.0,
+        "copper_armature": 1284.0,
+        "mcx_copper": 1374.5,
+        "mcx_zinc": 393.0,
+        "usd_inr": 95.15
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-08",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 895.0,
+        "honey_europe_uk": 900.0,
+        "brass_vilayati_local": 875.0,
+        "zinc_plant_pass": 360.0,
+        "zinc_99_95": 400.0,
+        "delhi_honey": 912.0,
+        "delhi_local": 863.0,
+        "copper_armature": 1286.0,
+        "mcx_copper": 1366.8,
+        "mcx_zinc": 389.2,
+        "usd_inr": 95.2
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 895.0,
+        "honey_europe_uk": 900.0,
+        "brass_vilayati_local": 875.0,
+        "zinc_plant_pass": 360.0,
+        "zinc_99_95": 400.0,
+        "delhi_honey": 912.0,
+        "delhi_local": 863.0,
+        "copper_armature": 1285.0,
+        "mcx_copper": 1366.8,
+        "mcx_zinc": 389.2,
+        "usd_inr": 95.2
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-10",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 900.0,
+        "honey_europe_uk": 905.0,
+        "brass_vilayati_local": 878.0,
+        "zinc_plant_pass": 361.0,
+        "zinc_99_95": 400.0,
+        "delhi_honey": 912.0,
+        "delhi_local": 863.0,
+        "copper_armature": 1283.0,
+        "mcx_copper": 1373.0,
+        "mcx_zinc": 389.5,
+        "usd_inr": 95.25
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 903.0,
+        "honey_europe_uk": 908.0,
+        "brass_vilayati_local": 885.0,
+        "zinc_plant_pass": 364.0,
+        "zinc_99_95": 402.0,
+        "delhi_honey": 915.0,
+        "delhi_local": 866.0,
+        "copper_armature": 1292.0,
+        "mcx_copper": 1382.5,
+        "mcx_zinc": 394.75,
+        "usd_inr": 95.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 907.0,
+        "honey_europe_uk": 912.0,
+        "brass_vilayati_local": 890.0,
+        "zinc_plant_pass": 364.0,
+        "zinc_99_95": 402.0,
+        "delhi_honey": 927.0,
+        "delhi_local": 878.0,
+        "copper_armature": 1292.0,
+        "mcx_copper": 1383.0,
+        "mcx_zinc": 395.7,
+        "usd_inr": 95.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 911.0,
+        "honey_europe_uk": 916.0,
+        "brass_vilayati_local": 895.0,
+        "zinc_plant_pass": 367.0,
+        "zinc_99_95": 405.0,
+        "delhi_honey": 932.0,
+        "delhi_local": 883.0,
+        "copper_armature": 1290.0,
+        "mcx_copper": 1379.0,
+        "mcx_zinc": 393.25,
+        "usd_inr": 95.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-14",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 911.0,
+        "honey_europe_uk": 916.0,
+        "brass_vilayati_local": 895.0,
+        "zinc_plant_pass": 368.0,
+        "zinc_99_95": 406.0,
+        "delhi_honey": 932.0,
+        "delhi_local": 883.0,
+        "copper_armature": 1290.0,
+        "mcx_copper": 1370.0,
+        "mcx_zinc": 393.25,
+        "usd_inr": 95.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 915.0,
+        "honey_europe_uk": 920.0,
+        "brass_vilayati_local": 900.0,
+        "zinc_plant_pass": 370.0,
+        "zinc_99_95": 406.0,
+        "delhi_honey": 934.0,
+        "delhi_local": 885.0,
+        "copper_armature": 1296.0,
+        "mcx_copper": 1379.0,
+        "mcx_zinc": 400.0,
+        "usd_inr": 95.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": ".  +",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": ". ⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "",
+        "mcx_zinc": "",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-18",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 920.0,
+        "honey_europe_uk": 925.0,
+        "brass_vilayati_local": 905.0,
+        "zinc_plant_pass": 372.0,
+        "zinc_99_95": 407.0,
+        "delhi_honey": 937.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1302.0,
+        "mcx_copper": 1379.0,
+        "mcx_zinc": 400.0,
+        "usd_inr": 95.65
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "↔️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-19",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 920.0,
+        "honey_europe_uk": 925.0,
+        "brass_vilayati_local": 905.0,
+        "zinc_plant_pass": 372.0,
+        "zinc_99_95": 407.0,
+        "delhi_honey": 937.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1296.0,
+        "mcx_copper": 1362.5,
+        "mcx_zinc": 396.0,
+        "usd_inr": 95.75
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-20",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 920.0,
+        "honey_europe_uk": 925.0,
+        "brass_vilayati_local": 905.0,
+        "zinc_plant_pass": 372.0,
+        "zinc_99_95": 407.0,
+        "delhi_honey": 937.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1300.0,
+        "mcx_copper": 1374.75,
+        "mcx_zinc": 400.5,
+        "usd_inr": 95.6
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 920.0,
+        "honey_europe_uk": 925.0,
+        "brass_vilayati_local": 905.0,
+        "zinc_plant_pass": 375.0,
+        "zinc_99_95": 410.0,
+        "delhi_honey": 937.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1306.0,
+        "mcx_copper": 1382.75,
+        "mcx_zinc": 405.75,
+        "usd_inr": 95.7
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 922.0,
+        "honey_europe_uk": 927.0,
+        "brass_vilayati_local": 907.0,
+        "zinc_plant_pass": 380.0,
+        "zinc_99_95": 415.0,
+        "delhi_honey": 937.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1306.0,
+        "mcx_copper": 1385.8,
+        "mcx_zinc": 407.6,
+        "usd_inr": 95.7
+      },
+      "indicators": {
+        "honey_gulf": "+/+",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-23",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 922.0,
+        "honey_europe_uk": 927.0,
+        "brass_vilayati_local": 907.0,
+        "zinc_plant_pass": 380.0,
+        "zinc_99_95": 415.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1306.0,
+        "mcx_copper": 1385.8,
+        "mcx_zinc": 407.6,
+        "usd_inr": 95.7
+      },
+      "indicators": {
+        "honey_gulf": "+/+",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬇️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 925.0,
+        "honey_europe_uk": 930.0,
+        "brass_vilayati_local": 910.0,
+        "zinc_plant_pass": 385.0,
+        "zinc_99_95": 420.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1306.0,
+        "mcx_copper": 1380.5,
+        "mcx_zinc": 413.25,
+        "usd_inr": 95.7
+      },
+      "indicators": {
+        "honey_gulf": "+/+",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 928.0,
+        "honey_europe_uk": 933.0,
+        "brass_vilayati_local": 913.0,
+        "zinc_plant_pass": 389.0,
+        "zinc_99_95": 430.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1306.0,
+        "mcx_copper": 1396.25,
+        "mcx_zinc": 433.0,
+        "usd_inr": 95.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 928.0,
+        "honey_europe_uk": 933.0,
+        "brass_vilayati_local": 913.0,
+        "zinc_plant_pass": 391.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1312.0,
+        "mcx_copper": 1381.75,
+        "mcx_zinc": 433.0,
+        "usd_inr": 95.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-28",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 930.0,
+        "honey_europe_uk": 935.0,
+        "brass_vilayati_local": 913.0,
+        "zinc_plant_pass": 395.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1308.0,
+        "mcx_copper": 1385.25,
+        "mcx_zinc": 439.75,
+        "usd_inr": 95.55
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-29",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 930.0,
+        "honey_europe_uk": 935.0,
+        "brass_vilayati_local": 913.0,
+        "zinc_plant_pass": 395.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1308.0,
+        "mcx_copper": 1385.25,
+        "mcx_zinc": 439.75,
+        "usd_inr": 95.55
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 930.0,
+        "honey_europe_uk": 935.0,
+        "brass_vilayati_local": 913.0,
+        "zinc_plant_pass": 395.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1308.0,
+        "mcx_copper": 1385.25,
+        "mcx_zinc": 439.75,
+        "usd_inr": 95.55
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-08-31",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 930.0,
+        "honey_europe_uk": 935.0,
+        "brass_vilayati_local": 913.0,
+        "zinc_plant_pass": 395.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1306.0,
+        "mcx_copper": 1387.0,
+        "mcx_zinc": 414.25,
+        "usd_inr": 95.45
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 932.0,
+        "honey_europe_uk": 937.0,
+        "brass_vilayati_local": 913.0,
+        "zinc_plant_pass": 396.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1306.0,
+        "mcx_copper": 1392.5,
+        "mcx_zinc": 421.25,
+        "usd_inr": 94.9
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 932.0,
+        "honey_europe_uk": 937.0,
+        "brass_vilayati_local": 913.0,
+        "zinc_plant_pass": 396.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1296.0,
+        "mcx_copper": 1364.75,
+        "mcx_zinc": 414.0,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-07",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 932.0,
+        "honey_europe_uk": 937.0,
+        "brass_vilayati_local": 913.0,
+        "zinc_plant_pass": 396.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 888.0,
+        "copper_armature": 1304.0,
+        "mcx_copper": 1375.5,
+        "mcx_zinc": 418.25,
+        "usd_inr": 94.4
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-08",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 936.0,
+        "honey_europe_uk": 941.0,
+        "brass_vilayati_local": 917.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 930.0,
+        "delhi_local": 890.0,
+        "copper_armature": 1320.0,
+        "mcx_copper": 1402.25,
+        "mcx_zinc": 423.5,
+        "usd_inr": 94.7
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 936.0,
+        "honey_europe_uk": 941.0,
+        "brass_vilayati_local": 917.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 933.0,
+        "delhi_local": 893.0,
+        "copper_armature": 1322.0,
+        "mcx_copper": 1406.5,
+        "mcx_zinc": 423.75,
+        "usd_inr": 95.05
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-10",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 940.0,
+        "honey_europe_uk": 945.0,
+        "brass_vilayati_local": 923.0,
+        "zinc_plant_pass": 405.0,
+        "zinc_99_95": 442.0,
+        "delhi_honey": 938.0,
+        "delhi_local": 898.0,
+        "copper_armature": 1342.0,
+        "mcx_copper": 1428.25,
+        "mcx_zinc": 428.0,
+        "usd_inr": 95.05
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 935.0,
+        "honey_europe_uk": 940.0,
+        "brass_vilayati_local": 920.0,
+        "zinc_plant_pass": 405.0,
+        "zinc_99_95": 442.0,
+        "delhi_honey": 952.0,
+        "delhi_local": 910.0,
+        "copper_armature": 1332.0,
+        "mcx_copper": 1378.3,
+        "mcx_zinc": 419.0,
+        "usd_inr": 95.55
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "p⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethu",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 935.0,
+        "honey_europe_uk": 940.0,
+        "brass_vilayati_local": 920.0,
+        "zinc_plant_pass": 405.0,
+        "zinc_99_95": 442.0,
+        "delhi_honey": 952.0,
+        "delhi_local": 910.0,
+        "copper_armature": 1322.0,
+        "mcx_copper": 1378.3,
+        "mcx_zinc": 419.0,
+        "usd_inr": 95.55
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "p⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethu",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-15",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 931.0,
+        "honey_europe_uk": 936.0,
+        "brass_vilayati_local": 916.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 949.0,
+        "delhi_local": 907.0,
+        "copper_armature": 1306.0,
+        "mcx_copper": 1362.5,
+        "mcx_zinc": 414.5,
+        "usd_inr": 95.85
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Markethu",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 931.0,
+        "honey_europe_uk": 936.0,
+        "brass_vilayati_local": 916.0,
+        "zinc_plant_pass": 402.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 948.0,
+        "delhi_local": 906.0,
+        "copper_armature": 1312.0,
+        "mcx_copper": 1372.0,
+        "mcx_zinc": 419.25,
+        "usd_inr": 95.9
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-17",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 933.0,
+        "honey_europe_uk": 938.0,
+        "brass_vilayati_local": 918.0,
+        "zinc_plant_pass": 402.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 948.0,
+        "delhi_local": 906.0,
+        "copper_armature": 1322.0,
+        "mcx_copper": 1379.0,
+        "mcx_zinc": 423.0,
+        "usd_inr": 95.95
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-19",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 937.0,
+        "honey_europe_uk": 942.0,
+        "brass_vilayati_local": 920.0,
+        "zinc_plant_pass": 405.0,
+        "zinc_99_95": 445.0,
+        "delhi_honey": 952.0,
+        "delhi_local": 952.0,
+        "copper_armature": 1342.0,
+        "mcx_copper": 1403.25,
+        "mcx_zinc": 433.25,
+        "usd_inr": 95.9
+      },
+      "indicators": {
+        "honey_gulf": "+ /-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-20",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 937.0,
+        "honey_europe_uk": 942.0,
+        "brass_vilayati_local": 920.0,
+        "zinc_plant_pass": 405.0,
+        "zinc_99_95": 445.0,
+        "delhi_honey": 952.0,
+        "delhi_local": 940.0,
+        "copper_armature": 1337.0,
+        "mcx_copper": 1403.25,
+        "mcx_zinc": 433.25,
+        "usd_inr": 95.9
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 939.0,
+        "honey_europe_uk": 944.0,
+        "brass_vilayati_local": 922.0,
+        "zinc_plant_pass": 405.0,
+        "zinc_99_95": 445.0,
+        "delhi_honey": 952.0,
+        "delhi_local": 940.0,
+        "copper_armature": 1347.0,
+        "mcx_copper": 1406.5,
+        "mcx_zinc": 435.5,
+        "usd_inr": 95.8
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 945.0,
+        "honey_europe_uk": 950.0,
+        "brass_vilayati_local": 926.0,
+        "zinc_plant_pass": 407.0,
+        "zinc_99_95": 450.0,
+        "delhi_honey": 955.0,
+        "delhi_local": 913.0,
+        "copper_armature": 1357.0,
+        "mcx_copper": 1418.5,
+        "mcx_zinc": 436.5,
+        "usd_inr": 95.75
+      },
+      "indicators": {
+        "honey_gulf": "+ /-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-23",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 945.0,
+        "honey_europe_uk": 950.0,
+        "brass_vilayati_local": 926.0,
+        "zinc_plant_pass": 407.0,
+        "zinc_99_95": 450.0,
+        "delhi_honey": 955.0,
+        "delhi_local": 913.0,
+        "copper_armature": 1357.0,
+        "mcx_copper": 1411.75,
+        "mcx_zinc": 432.5,
+        "usd_inr": 95.65
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-24",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 945.0,
+        "honey_europe_uk": 950.0,
+        "brass_vilayati_local": 926.0,
+        "zinc_plant_pass": 407.0,
+        "zinc_99_95": 450.0,
+        "delhi_honey": 955.0,
+        "delhi_local": 912.0,
+        "copper_armature": 1347.0,
+        "mcx_copper": 1402.5,
+        "mcx_zinc": 435.0,
+        "usd_inr": 95.9
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 945.0,
+        "honey_europe_uk": 950.0,
+        "brass_vilayati_local": 926.0,
+        "zinc_plant_pass": 405.0,
+        "zinc_99_95": 447.0,
+        "delhi_honey": 954.0,
+        "delhi_local": 912.0,
+        "copper_armature": 1349.0,
+        "mcx_copper": 1407.8,
+        "mcx_zinc": 423.95,
+        "usd_inr": 95.8
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 945.0,
+        "honey_europe_uk": 950.0,
+        "brass_vilayati_local": 926.0,
+        "zinc_plant_pass": 405.0,
+        "zinc_99_95": 447.0,
+        "delhi_honey": 954.0,
+        "delhi_local": 912.0,
+        "copper_armature": 1349.0,
+        "mcx_copper": 1407.8,
+        "mcx_zinc": 423.95,
+        "usd_inr": 95.8
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-29",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 940.0,
+        "honey_europe_uk": 945.0,
+        "brass_vilayati_local": 920.0,
+        "zinc_plant_pass": 404.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 947.0,
+        "delhi_local": 905.0,
+        "copper_armature": 1341.0,
+        "mcx_copper": 1402.0,
+        "mcx_zinc": 416.6,
+        "usd_inr": 96.1
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-09-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 940.0,
+        "honey_europe_uk": 945.0,
+        "brass_vilayati_local": 920.0,
+        "zinc_plant_pass": 404.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 938.0,
+        "delhi_local": 900.0,
+        "copper_armature": 1345.0,
+        "mcx_copper": 1405.0,
+        "mcx_zinc": 420.75,
+        "usd_inr": 95.95
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 940.0,
+        "honey_europe_uk": 945.0,
+        "brass_vilayati_local": 918.0,
+        "zinc_plant_pass": 403.0,
+        "zinc_99_95": 436.0,
+        "delhi_honey": 936.0,
+        "delhi_local": 898.0,
+        "copper_armature": 1347.0,
+        "mcx_copper": 1404.25,
+        "mcx_zinc": 416.75,
+        "usd_inr": 95.95
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "↔️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-03",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 938.0,
+        "honey_europe_uk": 944.0,
+        "brass_vilayati_local": 915.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 933.0,
+        "delhi_local": 895.0,
+        "copper_armature": 1351.0,
+        "mcx_copper": 1402.0,
+        "mcx_zinc": 411.65,
+        "usd_inr": 96.3
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-04",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 938.0,
+        "honey_europe_uk": 944.0,
+        "brass_vilayati_local": 915.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 933.0,
+        "delhi_local": 895.0,
+        "copper_armature": 1347.0,
+        "mcx_copper": 1402.0,
+        "mcx_zinc": 411.65,
+        "usd_inr": 96.3
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-05",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 938.0,
+        "honey_europe_uk": 944.0,
+        "brass_vilayati_local": 915.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 432.0,
+        "delhi_honey": 933.0,
+        "delhi_local": 895.0,
+        "copper_armature": 1347.0,
+        "mcx_copper": 1401.0,
+        "mcx_zinc": 408.25,
+        "usd_inr": 96.25
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 938.0,
+        "honey_europe_uk": 945.0,
+        "brass_vilayati_local": 915.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 432.0,
+        "delhi_honey": 932.0,
+        "delhi_local": 894.0,
+        "copper_armature": 1357.0,
+        "mcx_copper": 1414.5,
+        "mcx_zinc": 414.25,
+        "usd_inr": 96.4
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-07",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 938.0,
+        "honey_europe_uk": 945.0,
+        "brass_vilayati_local": 915.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 432.0,
+        "delhi_honey": 928.0,
+        "delhi_local": 890.0,
+        "copper_armature": 1351.0,
+        "mcx_copper": 1411.25,
+        "mcx_zinc": 417.85,
+        "usd_inr": 96.45
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-08",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 942.0,
+        "honey_europe_uk": 947.0,
+        "brass_vilayati_local": 915.0,
+        "zinc_plant_pass": 401.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 924.0,
+        "delhi_local": 886.0,
+        "copper_armature": 1361.0,
+        "mcx_copper": 1431.75,
+        "mcx_zinc": 424.5,
+        "usd_inr": 96.75
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-10",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 942.0,
+        "honey_europe_uk": 947.0,
+        "brass_vilayati_local": 905.0,
+        "zinc_plant_pass": 401.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 905.0,
+        "delhi_local": 867.0,
+        "copper_armature": 1355.0,
+        "mcx_copper": 1427.35,
+        "mcx_zinc": 422.15,
+        "usd_inr": 96.73
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 940.0,
+        "honey_europe_uk": 945.0,
+        "brass_vilayati_local": 902.0,
+        "zinc_plant_pass": 401.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 898.0,
+        "delhi_local": 860.0,
+        "copper_armature": 1355.0,
+        "mcx_copper": 1427.35,
+        "mcx_zinc": 422.15,
+        "usd_inr": 96.73
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 940.0,
+        "honey_europe_uk": 945.0,
+        "brass_vilayati_local": 900.0,
+        "zinc_plant_pass": 401.0,
+        "zinc_99_95": 437.0,
+        "delhi_honey": 898.0,
+        "delhi_local": 860.0,
+        "copper_armature": 1351.0,
+        "mcx_copper": 1422.75,
+        "mcx_zinc": 422.0,
+        "usd_inr": 96.65
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+l-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 938.0,
+        "honey_europe_uk": 943.0,
+        "brass_vilayati_local": 895.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 898.0,
+        "delhi_local": 860.0,
+        "copper_armature": 1351.0,
+        "mcx_copper": 1419.75,
+        "mcx_zinc": 418.75,
+        "usd_inr": 95.25
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-14",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 935.0,
+        "honey_europe_uk": 940.0,
+        "brass_vilayati_local": 890.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 888.0,
+        "delhi_local": 850.0,
+        "copper_armature": 1349.0,
+        "mcx_copper": 1421.0,
+        "mcx_zinc": 418.75,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-15",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 930.0,
+        "honey_europe_uk": 935.0,
+        "brass_vilayati_local": 880.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 880.0,
+        "delhi_local": 842.0,
+        "copper_armature": 1337.0,
+        "mcx_copper": 1397.75,
+        "mcx_zinc": 413.5,
+        "usd_inr": 94.9
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": ". ⬇️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-17",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 930.0,
+        "honey_europe_uk": 935.0,
+        "brass_vilayati_local": 875.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 878.0,
+        "delhi_local": 840.0,
+        "copper_armature": 1343.0,
+        "mcx_copper": 1402.3,
+        "mcx_zinc": 418.4,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-18",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 930.0,
+        "honey_europe_uk": 935.0,
+        "brass_vilayati_local": 875.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 885.0,
+        "delhi_local": 840.0,
+        "copper_armature": 1343.0,
+        "mcx_copper": 1402.3,
+        "mcx_zinc": 418.4,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "-",
+        "delhi_honey": "⬆️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-19",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 930.0,
+        "honey_europe_uk": 935.0,
+        "brass_vilayati_local": 870.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 432.0,
+        "delhi_honey": 885.0,
+        "delhi_local": 840.0,
+        "copper_armature": 1337.0,
+        "mcx_copper": 1404.35,
+        "mcx_zinc": 420.5,
+        "usd_inr": 94.8
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 925.0,
+        "honey_europe_uk": 930.0,
+        "brass_vilayati_local": 860.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 885.0,
+        "delhi_local": 840.0,
+        "copper_armature": 1327.0,
+        "mcx_copper": 1393.75,
+        "mcx_zinc": 424.75,
+        "usd_inr": 94.55
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/ -",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 920.0,
+        "honey_europe_uk": 925.0,
+        "brass_vilayati_local": 855.0,
+        "zinc_plant_pass": 398.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 885.0,
+        "delhi_local": 840.0,
+        "copper_armature": 1317.0,
+        "mcx_copper": 1370.0,
+        "mcx_zinc": 420.25,
+        "usd_inr": 94.35
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/ -",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "m50⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-24",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 915.0,
+        "honey_europe_uk": 920.0,
+        "brass_vilayati_local": 840.0,
+        "zinc_plant_pass": 398.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 870.0,
+        "delhi_local": 825.0,
+        "copper_armature": 1317.0,
+        "mcx_copper": 1378.35,
+        "mcx_zinc": 422.4,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 915.0,
+        "honey_europe_uk": 920.0,
+        "brass_vilayati_local": 840.0,
+        "zinc_plant_pass": 398.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 870.0,
+        "delhi_local": 825.0,
+        "copper_armature": 1311.0,
+        "mcx_copper": 1378.35,
+        "mcx_zinc": 422.4,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 910.0,
+        "honey_europe_uk": 915.0,
+        "brass_vilayati_local": 835.0,
+        "zinc_plant_pass": 398.0,
+        "zinc_99_95": 435.0,
+        "delhi_honey": 869.0,
+        "delhi_local": 824.0,
+        "copper_armature": 1317.0,
+        "mcx_copper": 1375.25,
+        "mcx_zinc": 422.25,
+        "usd_inr": 95.05
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "-",
+        "delhi_honey": "⬇️",
+        "delhi_local": "⬇️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "↔️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 910.0,
+        "honey_europe_uk": 915.0,
+        "brass_vilayati_local": 840.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 870.0,
+        "delhi_local": 825.0,
+        "copper_armature": 1327.0,
+        "mcx_copper": 1390.75,
+        "mcx_zinc": 433.0,
+        "usd_inr": 95.05
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/  -",
+        "zinc_99_95": "+/ -",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-28",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 910.0,
+        "honey_europe_uk": 915.0,
+        "brass_vilayati_local": 840.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 445.0,
+        "delhi_honey": 870.0,
+        "delhi_local": 825.0,
+        "copper_armature": 1337.0,
+        "mcx_copper": 1398.0,
+        "mcx_zinc": 445.75,
+        "usd_inr": 95.15
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/ -",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-29",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 910.0,
+        "honey_europe_uk": 915.0,
+        "brass_vilayati_local": 855.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 445.0,
+        "delhi_honey": 870.0,
+        "delhi_local": 825.0,
+        "copper_armature": 1345.0,
+        "mcx_copper": 1404.5,
+        "mcx_zinc": 418.25,
+        "usd_inr": 95.3
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-10-31",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 910.0,
+        "honey_europe_uk": 915.0,
+        "brass_vilayati_local": 860.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 874.0,
+        "delhi_local": 829.0,
+        "copper_armature": 1313.0,
+        "mcx_copper": 1373.0,
+        "mcx_zinc": 405.8,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/ -",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "m65⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-11-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 910.0,
+        "honey_europe_uk": 915.0,
+        "brass_vilayati_local": 860.0,
+        "zinc_plant_pass": 400.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 877.0,
+        "delhi_local": 832.0,
+        "copper_armature": 1315.0,
+        "mcx_copper": 1373.0,
+        "mcx_zinc": 405.8,
+        "usd_inr": 94.95
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/ -",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "m65⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-11-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 905.0,
+        "honey_europe_uk": 910.0,
+        "brass_vilayati_local": 860.0,
+        "zinc_plant_pass": 397.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 877.0,
+        "delhi_local": 832.0,
+        "copper_armature": 1327.0,
+        "mcx_copper": 1381.75,
+        "mcx_zinc": 409.0,
+        "usd_inr": 94.85
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬆️",
+        "mcx_copper": "⬆️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "⬇️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2026-11-03",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 900.0,
+        "honey_europe_uk": 905.0,
+        "brass_vilayati_local": 860.0,
+        "zinc_plant_pass": 397.0,
+        "zinc_99_95": 440.0,
+        "delhi_honey": 877.0,
+        "delhi_local": 832.0,
+        "copper_armature": 1323.0,
+        "mcx_copper": 1371.5,
+        "mcx_zinc": 413.75,
+        "usd_inr": 94.8
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+",
+        "delhi_honey": "↔️",
+        "delhi_local": "↔️",
+        "copper_armature": "⬇️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬆️",
+        "usd_inr": "↔️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is got from 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
+    },
     {
       "date": "2026-11-04",
       "time": "10:30",
@@ -1224,5 +6925,5 @@
       "gst_extra": true
     }
   ],
-  "updated_at": "2026-12-16T05:31:21.479529+00:00"
+  "updated_at": "2026-12-16T05:35:41.415078+00:00"
 }
