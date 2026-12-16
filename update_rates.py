@@ -1,4 +1,4 @@
-import json, re
+import json, re, time
 from pathlib import Path
 from urllib.request import Request, urlopen
 from html import unescape
@@ -60,14 +60,23 @@ def main():
     cursor = None
     for _ in range(60):
         page = url + ("?before="+str(cursor) if cursor else "")
-        html = urlopen(Request(page, headers={"User-Agent":"Mozilla/5.0"}), timeout=30).read().decode()
+        for attempt in range(3):
+            try:
+                html = urlopen(Request(page, headers={"User-Agent":"Mozilla/5.0", "Cache-Control":"no-cache"}), timeout=30).read().decode()
+                break
+            except OSError:
+                if attempt == 2:
+                    raise
+                time.sleep(5 * (attempt + 1))
         posts = re.findall(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', html, re.S)
         dates = []
         for post in posts:
             body = unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", "\n", post)))
             try:
                 new = parse(body)
-            except ValueError:
+            except ValueError as exc:
+                if re.search(r"Brass\s+Vil|Honey\s+Gulf", body, re.I):
+                    print(f"::warning::Bulletin parse failed: {exc}")
                 continue
             dates.append(new["date"])
             if cutoff <= new["date"] <= today.isoformat():
@@ -82,6 +91,10 @@ def main():
     records = [v for k,v in sorted(history.items()) if cutoff <= k[0] <= today.isoformat()]
     if not records:
         raise SystemExit("No complete recent bulletin; existing data preserved")
+    if records[-1]["date"] != today.isoformat():
+        print(f"::warning::No complete bulletin for today; latest available date: {records[-1]['date']}")
+    else:
+        print(f"Latest bulletin: {records[-1]['date']} {records[-1]['time']} IST")
     result = dict(records[-1],status="updated",timezone="Asia/Kolkata",currency="INR",unit="kg",units={"usd_inr":"INR per USD"},history_days=30,history=records)
     if any("brassb2b" in json.dumps(v).lower() for v in result.values()):
         raise SystemExit("Branding detected; refusing publication")
