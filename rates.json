@@ -46,6 +46,7 @@
   "history_years": 5,
   "history_backfill_complete": true,
   "history_recovery_v2_complete": true,
+  "history_recovery_v3_complete": true,
   "history": [
     {
       "date": "2023-01-10",
@@ -11265,5 +11266,5 @@
       "gst_extra": true
     }
   ],
-  "updated_at": "2026-12-16T10:42:45.403902+00:00"
+  "updated_at": "2026-12-16T11:30:04.907006+00:00"
 }
