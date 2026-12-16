@@ -1,0 +1,13 @@
+{
+  "source": "https://t.me/brassb2b",
+  "status": "pending_first_update",
+  "date": null,
+  "currency": "INR",
+  "unit": "kg",
+  "gst_extra": true,
+  "rates": {
+    "brass_vilayati_local": null,
+    "honey_europe_uk": null,
+    "honey_gulf": null
+  }
+}
