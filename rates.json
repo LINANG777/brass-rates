@@ -48,6 +48,4345 @@
   "history_recovery_v2_complete": true,
   "history": [
     {
+      "date": "2023-01-10",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 481.0,
+        "honey_europe_uk": 488.0,
+        "brass_vilayati_local": 450.0,
+        "zinc_plant_pass": 270.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "~455+/-",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 484.0,
+        "honey_europe_uk": 492.0,
+        "brass_vilayati_local": 455.0,
+        "zinc_plant_pass": 272.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 488.0,
+        "honey_europe_uk": 496.0,
+        "brass_vilayati_local": 458.0,
+        "zinc_plant_pass": 272.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 498.0,
+        "brass_vilayati_local": 460.0,
+        "zinc_plant_pass": 275.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-15",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 493.0,
+        "honey_europe_uk": 500.0,
+        "brass_vilayati_local": 462.0,
+        "zinc_plant_pass": 275.0,
+        "zinc_99_95": 300.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 493.0,
+        "honey_europe_uk": 500.0,
+        "brass_vilayati_local": 462.0,
+        "zinc_plant_pass": 275.0,
+        "zinc_99_95": 300.0
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~278 +/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-17",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 493.0,
+        "honey_europe_uk": 500.0,
+        "brass_vilayati_local": 462.0,
+        "zinc_plant_pass": 275.0,
+        "zinc_99_95": 300.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~277+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-18",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 493.0,
+        "honey_europe_uk": 500.0,
+        "brass_vilayati_local": 462.0,
+        "zinc_plant_pass": 275.0,
+        "zinc_99_95": 300.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~277+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-19",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 493.0,
+        "honey_europe_uk": 500.0,
+        "brass_vilayati_local": 462.0,
+        "zinc_plant_pass": 277.0,
+        "zinc_99_95": 300.0
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 495.0,
+        "honey_europe_uk": 503.0,
+        "brass_vilayati_local": 464.0,
+        "zinc_plant_pass": 277.0,
+        "zinc_99_95": 303.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~280+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 495.0,
+        "honey_europe_uk": 503.0,
+        "brass_vilayati_local": 464.0,
+        "zinc_plant_pass": 277.0,
+        "zinc_99_95": 303.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~280+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-23",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 498.0,
+        "honey_europe_uk": 505.0,
+        "brass_vilayati_local": 465.0,
+        "zinc_plant_pass": 280.0,
+        "zinc_99_95": 305.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-24",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 498.0,
+        "honey_europe_uk": 505.0,
+        "brass_vilayati_local": 465.0,
+        "zinc_plant_pass": 282.0,
+        "zinc_99_95": 305.0
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 498.0,
+        "honey_europe_uk": 505.0,
+        "brass_vilayati_local": 465.0,
+        "zinc_plant_pass": 282.0,
+        "zinc_99_95": 305.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 498.0,
+        "honey_europe_uk": 505.0,
+        "brass_vilayati_local": 465.0,
+        "zinc_plant_pass": 282.0,
+        "zinc_99_95": 305.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-28",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 498.0,
+        "honey_europe_uk": 505.0,
+        "brass_vilayati_local": 465.0,
+        "zinc_plant_pass": 282.0,
+        "zinc_99_95": 305.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-29",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 498.0,
+        "honey_europe_uk": 505.0,
+        "brass_vilayati_local": 465.0,
+        "zinc_plant_pass": 282.0,
+        "zinc_99_95": 305.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 496.0,
+        "honey_europe_uk": 504.0,
+        "brass_vilayati_local": 463.0,
+        "zinc_plant_pass": 282.0,
+        "zinc_99_95": 305.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-01-31",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 494.0,
+        "honey_europe_uk": 502.0,
+        "brass_vilayati_local": 461.0,
+        "zinc_plant_pass": 280.0,
+        "zinc_99_95": 305.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 494.0,
+        "honey_europe_uk": 502.0,
+        "brass_vilayati_local": 462.0,
+        "zinc_plant_pass": 280.0,
+        "zinc_99_95": 305.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 492.0,
+        "honey_europe_uk": 500.0,
+        "brass_vilayati_local": 460.0,
+        "zinc_plant_pass": 278.0,
+        "zinc_99_95": 305.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/ -",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-04",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 498.0,
+        "brass_vilayati_local": 458.0,
+        "zinc_plant_pass": 272.0,
+        "zinc_99_95": 295.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-05",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 498.0,
+        "brass_vilayati_local": 458.0,
+        "zinc_plant_pass": 272.0,
+        "zinc_99_95": 295.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 488.0,
+        "honey_europe_uk": 496.0,
+        "brass_vilayati_local": 455.0,
+        "zinc_plant_pass": 272.0,
+        "zinc_99_95": 295.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-07",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 486.0,
+        "honey_europe_uk": 493.0,
+        "brass_vilayati_local": 453.0,
+        "zinc_plant_pass": 268.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~270 +/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-08",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 486.0,
+        "honey_europe_uk": 493.0,
+        "brass_vilayati_local": 453.0,
+        "zinc_plant_pass": 270.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~272 +/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 486.0,
+        "honey_europe_uk": 493.0,
+        "brass_vilayati_local": 453.0,
+        "zinc_plant_pass": 268.0,
+        "zinc_99_95": 288.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 484.0,
+        "honey_europe_uk": 491.0,
+        "brass_vilayati_local": 450.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 484.0,
+        "honey_europe_uk": 491.0,
+        "brass_vilayati_local": 450.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 484.0,
+        "honey_europe_uk": 491.0,
+        "brass_vilayati_local": 450.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-14",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 482.0,
+        "honey_europe_uk": 490.0,
+        "brass_vilayati_local": 447.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-15",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 482.0,
+        "honey_europe_uk": 490.0,
+        "brass_vilayati_local": 447.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 480.0,
+        "honey_europe_uk": 488.0,
+        "brass_vilayati_local": 445.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~265",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-17",
+      "time": "10:50",
+      "rates": {
+        "honey_gulf": 480.0,
+        "honey_europe_uk": 488.0,
+        "brass_vilayati_local": 445.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~265",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-19",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 480.0,
+        "honey_europe_uk": 486.0,
+        "brass_vilayati_local": 445.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~265",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-20",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 480.0,
+        "honey_europe_uk": 486.0,
+        "brass_vilayati_local": 445.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~265",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 482.0,
+        "honey_europe_uk": 488.0,
+        "brass_vilayati_local": 447.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 484.0,
+        "honey_europe_uk": 490.0,
+        "brass_vilayati_local": 449.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-23",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 484.0,
+        "honey_europe_uk": 490.0,
+        "brass_vilayati_local": 447.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 483.0,
+        "honey_europe_uk": 488.0,
+        "brass_vilayati_local": 445.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "~265 +/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 483.0,
+        "honey_europe_uk": 488.0,
+        "brass_vilayati_local": 445.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "~265 +/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 483.0,
+        "honey_europe_uk": 488.0,
+        "brass_vilayati_local": 445.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-02-28",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 483.0,
+        "honey_europe_uk": 488.0,
+        "brass_vilayati_local": 445.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 485.0,
+        "honey_europe_uk": 490.0,
+        "brass_vilayati_local": 447.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "~265 +/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 485.0,
+        "honey_europe_uk": 490.0,
+        "brass_vilayati_local": 447.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-04",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 485.0,
+        "honey_europe_uk": 490.0,
+        "brass_vilayati_local": 447.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-05",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 485.0,
+        "honey_europe_uk": 490.0,
+        "brass_vilayati_local": 447.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 488.0,
+        "honey_europe_uk": 493.0,
+        "brass_vilayati_local": 450.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~265 +/-",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-07",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 495.0,
+        "brass_vilayati_local": 454.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 285.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "~460 +/-",
+        "zinc_plant_pass": "~265 +/-",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 495.0,
+        "brass_vilayati_local": 455.0,
+        "zinc_plant_pass": 262.0,
+        "zinc_99_95": 282.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "~460 +/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-10",
+      "time": "10:45",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 495.0,
+        "brass_vilayati_local": 460.0,
+        "zinc_plant_pass": 262.0,
+        "zinc_99_95": 282.0
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 493.0,
+        "honey_europe_uk": 498.0,
+        "brass_vilayati_local": 465.0,
+        "zinc_plant_pass": 262.0,
+        "zinc_99_95": 282.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 493.0,
+        "honey_europe_uk": 498.0,
+        "brass_vilayati_local": 465.0,
+        "zinc_plant_pass": 258.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~262 +/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 495.0,
+        "honey_europe_uk": 500.0,
+        "brass_vilayati_local": 468.0,
+        "zinc_plant_pass": 255.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~260+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-14",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 495.0,
+        "honey_europe_uk": 500.0,
+        "brass_vilayati_local": 468.0,
+        "zinc_plant_pass": 255.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-15",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 495.0,
+        "honey_europe_uk": 500.0,
+        "brass_vilayati_local": 468.0,
+        "zinc_plant_pass": 255.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 492.0,
+        "honey_europe_uk": 497.0,
+        "brass_vilayati_local": 466.0,
+        "zinc_plant_pass": 255.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-18",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 492.0,
+        "honey_europe_uk": 497.0,
+        "brass_vilayati_local": 463.0,
+        "zinc_plant_pass": 252.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~ 255 +/-",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-19",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 492.0,
+        "honey_europe_uk": 497.0,
+        "brass_vilayati_local": 463.0,
+        "zinc_plant_pass": 252.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~ 255 +/-",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-20",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 495.0,
+        "brass_vilayati_local": 460.0,
+        "zinc_plant_pass": 252.0,
+        "zinc_99_95": 270.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 495.0,
+        "brass_vilayati_local": 460.0,
+        "zinc_plant_pass": 252.0,
+        "zinc_99_95": 270.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 495.0,
+        "brass_vilayati_local": 460.0,
+        "zinc_plant_pass": 252.0,
+        "zinc_99_95": 270.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-23",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 495.0,
+        "brass_vilayati_local": 460.0,
+        "zinc_plant_pass": 252.0,
+        "zinc_99_95": 270.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 490.0,
+        "honey_europe_uk": 495.0,
+        "brass_vilayati_local": 460.0,
+        "zinc_plant_pass": 252.0,
+        "zinc_99_95": 270.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2023-03-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 493.0,
+        "honey_europe_uk": 498.0,
+        "brass_vilayati_local": 462.0,
+        "zinc_plant_pass": 252.0,
+        "zinc_99_95": 270.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "~255 +/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "prices are for",
+        "Information only.",
+        "above information got from the market, prices are depends on  Quality, Quantity and Payment terms. LME and MCX data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-07-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 575.0,
+        "honey_europe_uk": 580.0,
+        "brass_vilayati_local": 545.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 276.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-07-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 575.0,
+        "honey_europe_uk": 580.0,
+        "brass_vilayati_local": 545.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 276.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-07-29",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 575.0,
+        "honey_europe_uk": 580.0,
+        "brass_vilayati_local": 545.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 274.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-07-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 575.0,
+        "honey_europe_uk": 580.0,
+        "brass_vilayati_local": 545.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 274.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-07-31",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 579.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 245.0,
+        "zinc_99_95": 272.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 245.0,
+        "zinc_99_95": 272.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 542.0,
+        "zinc_plant_pass": 245.0,
+        "zinc_99_95": 272.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-03",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 542.0,
+        "zinc_plant_pass": 245.0,
+        "zinc_99_95": 272.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-05",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 579.0,
+        "brass_vilayati_local": 542.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 572.0,
+        "honey_europe_uk": 579.0,
+        "brass_vilayati_local": 542.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-07",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 571.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-08",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 571.0,
+        "honey_europe_uk": 577.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 571.0,
+        "honey_europe_uk": 577.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-10",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 571.0,
+        "honey_europe_uk": 577.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/ -"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 572.0,
+        "honey_europe_uk": 577.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 572.0,
+        "honey_europe_uk": 577.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 277.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 277.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-14",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 277.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-19",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 277.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-20",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 277.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 277.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-24",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 277.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 275.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for reference      only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 276.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 276.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-28",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 573.0,
+        "honey_europe_uk": 578.0,
+        "brass_vilayati_local": 543.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 276.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 575.0,
+        "honey_europe_uk": 581.0,
+        "brass_vilayati_local": 544.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 279.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-08-31",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 575.0,
+        "honey_europe_uk": 581.0,
+        "brass_vilayati_local": 544.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 279.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 575.0,
+        "honey_europe_uk": 581.0,
+        "brass_vilayati_local": 546.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 279.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 575.0,
+        "honey_europe_uk": 581.0,
+        "brass_vilayati_local": 546.0,
+        "zinc_plant_pass": 246.0,
+        "zinc_99_95": 280.0
+      },
+      "indicators": {
+        "honey_gulf": "+",
+        "honey_europe_uk": "+",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-03",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 577.0,
+        "honey_europe_uk": 583.0,
+        "brass_vilayati_local": 547.0,
+        "zinc_plant_pass": 247.0,
+        "zinc_99_95": 283.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-04",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 578.0,
+        "honey_europe_uk": 584.0,
+        "brass_vilayati_local": 547.0,
+        "zinc_plant_pass": 249.0,
+        "zinc_99_95": 283.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 578.0,
+        "honey_europe_uk": 583.0,
+        "brass_vilayati_local": 547.0,
+        "zinc_plant_pass": 249.0,
+        "zinc_99_95": 283.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-07",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 578.0,
+        "honey_europe_uk": 583.0,
+        "brass_vilayati_local": 547.0,
+        "zinc_plant_pass": 249.0,
+        "zinc_99_95": 283.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-08",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 578.0,
+        "honey_europe_uk": 583.0,
+        "brass_vilayati_local": 547.0,
+        "zinc_plant_pass": 249.0,
+        "zinc_99_95": 283.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 578.0,
+        "honey_europe_uk": 584.0,
+        "brass_vilayati_local": 547.0,
+        "zinc_plant_pass": 249.0,
+        "zinc_99_95": 283.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-10",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 576.0,
+        "honey_europe_uk": 583.0,
+        "brass_vilayati_local": 546.0,
+        "zinc_plant_pass": 248.0,
+        "zinc_99_95": 283.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 576.0,
+        "honey_europe_uk": 583.0,
+        "brass_vilayati_local": 546.0,
+        "zinc_plant_pass": 248.0,
+        "zinc_99_95": 283.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 581.0,
+        "honey_europe_uk": 586.0,
+        "brass_vilayati_local": 550.0,
+        "zinc_plant_pass": 251.0,
+        "zinc_99_95": 287.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-14",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 581.0,
+        "honey_europe_uk": 586.0,
+        "brass_vilayati_local": 550.0,
+        "zinc_plant_pass": 251.0,
+        "zinc_99_95": 287.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-15",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 582.0,
+        "honey_europe_uk": 587.0,
+        "brass_vilayati_local": 552.0,
+        "zinc_plant_pass": 251.0,
+        "zinc_99_95": 287.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 583.0,
+        "honey_europe_uk": 588.0,
+        "brass_vilayati_local": 553.0,
+        "zinc_plant_pass": 252.0,
+        "zinc_99_95": 288.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-17",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 583.0,
+        "honey_europe_uk": 588.0,
+        "brass_vilayati_local": 553.0,
+        "zinc_plant_pass": 252.0,
+        "zinc_99_95": 289.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-18",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 581.0,
+        "honey_europe_uk": 586.0,
+        "brass_vilayati_local": 551.0,
+        "zinc_plant_pass": 251.0,
+        "zinc_99_95": 288.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-20",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 581.0,
+        "honey_europe_uk": 586.0,
+        "brass_vilayati_local": 551.0,
+        "zinc_plant_pass": 250.0,
+        "zinc_99_95": 286.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-21",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 581.0,
+        "honey_europe_uk": 586.0,
+        "brass_vilayati_local": 551.0,
+        "zinc_plant_pass": 250.0,
+        "zinc_99_95": 286.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 581.0,
+        "honey_europe_uk": 586.0,
+        "brass_vilayati_local": 552.0,
+        "zinc_plant_pass": 250.0,
+        "zinc_99_95": 286.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-23",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 581.0,
+        "honey_europe_uk": 586.0,
+        "brass_vilayati_local": 552.0,
+        "zinc_plant_pass": 250.0,
+        "zinc_99_95": 286.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-24",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 581.0,
+        "honey_europe_uk": 586.0,
+        "brass_vilayati_local": 552.0,
+        "zinc_plant_pass": 250.0,
+        "zinc_99_95": 286.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 590.0,
+        "honey_europe_uk": 595.0,
+        "brass_vilayati_local": 560.0,
+        "zinc_plant_pass": 253.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 590.0,
+        "honey_europe_uk": 595.0,
+        "brass_vilayati_local": 560.0,
+        "zinc_plant_pass": 253.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": ". -",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-28",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 590.0,
+        "honey_europe_uk": 595.0,
+        "brass_vilayati_local": 560.0,
+        "zinc_plant_pass": 253.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": ". -",
+        "zinc_99_95": "-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-29",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 590.0,
+        "honey_europe_uk": 595.0,
+        "brass_vilayati_local": 560.0,
+        "zinc_plant_pass": 255.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": ". +/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-09-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 592.0,
+        "honey_europe_uk": 597.0,
+        "brass_vilayati_local": 562.0,
+        "zinc_plant_pass": 255.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 592.0,
+        "honey_europe_uk": 597.0,
+        "brass_vilayati_local": 562.0,
+        "zinc_plant_pass": 255.0,
+        "zinc_99_95": 290.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 593.0,
+        "honey_europe_uk": 598.0,
+        "brass_vilayati_local": 563.0,
+        "zinc_plant_pass": 258.0,
+        "zinc_99_95": 296.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-04",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 600.0,
+        "honey_europe_uk": 606.0,
+        "brass_vilayati_local": 570.0,
+        "zinc_plant_pass": 260.0,
+        "zinc_99_95": 302.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-05",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 600.0,
+        "honey_europe_uk": 606.0,
+        "brass_vilayati_local": 570.0,
+        "zinc_plant_pass": 261.0,
+        "zinc_99_95": 302.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 602.0,
+        "honey_europe_uk": 608.0,
+        "brass_vilayati_local": 573.0,
+        "zinc_plant_pass": 262.0,
+        "zinc_99_95": 302.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-07",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 600.0,
+        "honey_europe_uk": 608.0,
+        "brass_vilayati_local": 573.0,
+        "zinc_plant_pass": 262.0,
+        "zinc_99_95": 302.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-08",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 601.0,
+        "honey_europe_uk": 609.0,
+        "brass_vilayati_local": 573.0,
+        "zinc_plant_pass": 262.0,
+        "zinc_99_95": 302.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 604.0,
+        "honey_europe_uk": 610.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 262.0,
+        "zinc_99_95": 302.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 601.0,
+        "honey_europe_uk": 607.0,
+        "brass_vilayati_local": 572.0,
+        "zinc_plant_pass": 262.0,
+        "zinc_99_95": 302.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 601.0,
+        "honey_europe_uk": 607.0,
+        "brass_vilayati_local": 572.0,
+        "zinc_plant_pass": 261.0,
+        "zinc_99_95": 302.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 602.0,
+        "honey_europe_uk": 608.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 261.0,
+        "zinc_99_95": 302.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-14",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 603.0,
+        "honey_europe_uk": 609.0,
+        "brass_vilayati_local": 576.0,
+        "zinc_plant_pass": 261.0,
+        "zinc_99_95": 302.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-15",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 603.0,
+        "honey_europe_uk": 609.0,
+        "brass_vilayati_local": 576.0,
+        "zinc_plant_pass": 260.0,
+        "zinc_99_95": 300.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 602.0,
+        "honey_europe_uk": 608.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 260.0,
+        "zinc_99_95": 300.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-17",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 602.0,
+        "honey_europe_uk": 608.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 260.0,
+        "zinc_99_95": 300.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-18",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 602.0,
+        "honey_europe_uk": 608.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 260.0,
+        "zinc_99_95": 300.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 606.0,
+        "honey_europe_uk": 612.0,
+        "brass_vilayati_local": 581.0,
+        "zinc_plant_pass": 263.0,
+        "zinc_99_95": 308.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 610.0,
+        "honey_europe_uk": 615.0,
+        "brass_vilayati_local": 585.0,
+        "zinc_plant_pass": 264.0,
+        "zinc_99_95": 308.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-28",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 610.0,
+        "honey_europe_uk": 615.0,
+        "brass_vilayati_local": 585.0,
+        "zinc_plant_pass": 264.0,
+        "zinc_99_95": 308.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-29",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 610.0,
+        "honey_europe_uk": 615.0,
+        "brass_vilayati_local": 585.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 308.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-10-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 610.0,
+        "honey_europe_uk": 615.0,
+        "brass_vilayati_local": 585.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 308.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 610.0,
+        "honey_europe_uk": 615.0,
+        "brass_vilayati_local": 585.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 308.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 610.0,
+        "honey_europe_uk": 615.0,
+        "brass_vilayati_local": 585.0,
+        "zinc_plant_pass": 265.0,
+        "zinc_99_95": 308.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-03",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 610.0,
+        "honey_europe_uk": 615.0,
+        "brass_vilayati_local": 585.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 309.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live.🇮🇳🥇 देश का No.1 ब्रास चैनल  🇮🇳🥇",
+        "29000+ मेंबर्स",
+        "Bulletin  📣",
+        "📆 Date : 04.11.2025  🕥 10:30 AM",
+        "Monday.",
+        "Market trend ⬆️",
+        "Jamnagar",
+        "Brass (Retail reference rates)  ⬇️",
+        "Honey Gulf.                 :     607+/-",
+        "Honey Europe/U.K.    :    612+/-",
+        "Brass Vilaity (Import) :    -",
+        "Brass Vilaity. (Local)   :   582+/ -",
+        "Zinc (Retail reference rates ) ⬇️",
+        "Plant Pass                :  265+/-",
+        "Zinc 99.95                :  309 +/-",
+        "Irani.                         :",
+        "Delhi",
+        "Brass",
+        "Honey : 597 ⬇️",
+        "Local   : 558 ⬇️",
+        "Copper",
+        "Armature :  885 ⬇️",
+        "Source : Market Hub",
+        "Mumbai",
+        "Brass Honey :",
+        "Cu Armature :",
+        "MCX",
+        "Copper  :  1003.00 ⬇️",
+        "Zinc       :  .303.25 ⬆️",
+        "📊 LME 3M : 10750 ⬇️",
+        "💰$/₹  :  88.55 ⬇️",
+        "👉 GST  Extra.",
+        "👉 Disclaimer :",
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-05",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 605.0,
+        "honey_europe_uk": 611.0,
+        "brass_vilayati_local": 580.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 309.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-06",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 605.0,
+        "honey_europe_uk": 611.0,
+        "brass_vilayati_local": 580.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 309.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-08",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 605.0,
+        "honey_europe_uk": 611.0,
+        "brass_vilayati_local": 580.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 309.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-09",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 605.0,
+        "honey_europe_uk": 611.0,
+        "brass_vilayati_local": 580.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 309.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-10",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 607.0,
+        "honey_europe_uk": 613.0,
+        "brass_vilayati_local": 583.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 309.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-11",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 607.0,
+        "honey_europe_uk": 613.0,
+        "brass_vilayati_local": 583.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 309.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-12",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 607.0,
+        "honey_europe_uk": 613.0,
+        "brass_vilayati_local": 583.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 309.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-13",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 607.0,
+        "honey_europe_uk": 613.0,
+        "brass_vilayati_local": 583.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 309.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-15",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 605.0,
+        "honey_europe_uk": 611.0,
+        "brass_vilayati_local": 580.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 311.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-16",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 605.0,
+        "honey_europe_uk": 611.0,
+        "brass_vilayati_local": 580.0,
+        "zinc_plant_pass": 266.0,
+        "zinc_99_95": 311.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-17",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 605.0,
+        "honey_europe_uk": 611.0,
+        "brass_vilayati_local": 580.0,
+        "zinc_plant_pass": 267.0,
+        "zinc_99_95": 311.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-18",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 600.0,
+        "honey_europe_uk": 606.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 267.0,
+        "zinc_99_95": 311.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-19",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 600.0,
+        "honey_europe_uk": 606.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 267.0,
+        "zinc_99_95": 315.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/ -",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-20",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 600.0,
+        "honey_europe_uk": 606.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 267.0,
+        "zinc_99_95": 315.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 600.0,
+        "honey_europe_uk": 606.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 267.0,
+        "zinc_99_95": 318.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-23",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 600.0,
+        "honey_europe_uk": 606.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 267.0,
+        "zinc_99_95": 318.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-24",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 600.0,
+        "honey_europe_uk": 606.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 267.0,
+        "zinc_99_95": 318.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-25",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 602.0,
+        "honey_europe_uk": 608.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 267.0,
+        "zinc_99_95": 318.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-26",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 603.0,
+        "honey_europe_uk": 609.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 267.0,
+        "zinc_99_95": 318.0
+      },
+      "indicators": {
+        "honey_gulf": "+/-",
+        "honey_europe_uk": "+/-",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-27",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 603.0,
+        "honey_europe_uk": 609.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 267.0,
+        "zinc_99_95": 320.0
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-29",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 608.0,
+        "honey_europe_uk": 615.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 270.0,
+        "zinc_99_95": 320.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-11-30",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 608.0,
+        "honey_europe_uk": 615.0,
+        "brass_vilayati_local": 575.0,
+        "zinc_plant_pass": 270.0,
+        "zinc_99_95": 320.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-12-01",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 610.0,
+        "honey_europe_uk": 617.0,
+        "brass_vilayati_local": 580.0,
+        "zinc_plant_pass": 272.0,
+        "zinc_99_95": 320.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-12-02",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 610.0,
+        "honey_europe_uk": 617.0,
+        "brass_vilayati_local": 580.0,
+        "zinc_plant_pass": 272.0,
+        "zinc_99_95": 320.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
+      "date": "2025-12-03",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 612.0,
+        "honey_europe_uk": 619.0,
+        "brass_vilayati_local": 582.0,
+        "zinc_plant_pass": 272.0,
+        "zinc_99_95": 320.0
+      },
+      "indicators": {
+        "honey_gulf": "+/ -",
+        "honey_europe_uk": "+/ -",
+        "brass_vilayati_local": "+/-",
+        "zinc_plant_pass": "+/-",
+        "zinc_99_95": "+/-"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information got from 'Jamnagar Factory Owners Association Rate Committee' and market source.",
+        "Actual Prices may vary  on  Quality, Quantity and Payment terms.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market Hub",
+      "gst_extra": true
+    },
+    {
       "date": "2026-05-05",
       "time": "10:30",
       "rates": {
@@ -6926,5 +11265,5 @@
       "gst_extra": true
     }
   ],
-  "updated_at": "2026-12-16T10:31:03.011696+00:00"
+  "updated_at": "2026-12-16T10:42:45.403902+00:00"
 }
