@@ -1,13 +1,14 @@
 {
   "source": "https://t.me/brassb2b",
-  "status": "pending_first_update",
-  "date": null,
+  "status": "updated",
+  "date": "2026-12-15",
   "currency": "INR",
   "unit": "kg",
   "gst_extra": true,
   "rates": {
-    "brass_vilayati_local": null,
-    "honey_europe_uk": null,
-    "honey_gulf": null
-  }
+    "brass_vilayati_local": 740.0,
+    "honey_europe_uk": 785.0,
+    "honey_gulf": 780.0
+  },
+  "updated_at": "2026-12-16T04:30:25.859050+00:00"
 }
