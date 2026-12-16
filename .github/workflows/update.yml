@@ -1,7 +1,14 @@
 name: Update brass rates
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    # Priority polling: 10:15 AM–12:00 PM IST (04:45–06:30 UTC)
+    - cron: '45,50,55 4 * * *'
+    - cron: '*/5 5 * * *'
+    - cron: '0,5,10,15,20,25,30 6 * * *'
+    # Regular polling outside the priority window
+    - cron: '*/15 0-3,7-23 * * *'
+    - cron: '0,15,30 4 * * *'
+    - cron: '45 6 * * *'
   workflow_dispatch:
   push:
     paths:
