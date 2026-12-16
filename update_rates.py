@@ -44,6 +44,88 @@ def parse(body):
     source = re.search(r"(?im)^\s*Source\s*:\s*([^\n]+)", body)
     return dict(status="updated",date=stamp.date().isoformat(),time=stamp.strftime("%H:%M"),timezone="Asia/Kolkata",currency="INR",unit="kg",gst_extra=True,rates=rates,indicators=indicators,units={"usd_inr":"INR per USD"},market_source=source[1].strip() if source else None,terms_and_conditions=[re.sub(r"(?i)brass\s*b2b(?:\s+rate\s+bulletin)?", "", t).strip() for t in terms])
 
+
+def parse_delhi(body):
+    body = body.replace("*", "").replace("\xa0", " ")
+    if not re.search(r"DELHI METAL MARKET RATES", body, re.I):
+        return None
+    d = re.search(r"\bDate\s*:?\s*(\d{1,2}[./-]\d{1,2}[./-]\d{4})", body, re.I)
+    if not d:
+        return None
+    date = datetime.strptime(re.sub(r"[/-]", ".", d[1]), "%d.%m.%Y").date().isoformat()
+    t = re.search(r"\((\d{1,2})[.:](\d{2})\)", body)
+    stamp = f"{int(t[1]):02d}:{t[2]}" if t else None
+    headings = {"brass":"brass","gunmetal":"gunmetal","ahmedabad rates":"ahmedabad","aluminium":"aluminium","lead":"lead","nickle":"nickel","nickel":"nickel","zinc":"zinc","tin":"tin","cadmium":"cadmium","cast iron":"cast_iron","ss (industrial)":"stainless_steel"}
+    categories = {}
+    section = None
+    def add(label, raw):
+        m = re.fullmatch(r"(\d+(?:\.\d+)?)(\+)?(?:\s*/\s*(\d+(?:\.\d+)?))?", raw)
+        if not m:
+            return
+        lo = float(m[1])
+        hi = float(m[3]) if m[3] else (None if m[2] else lo)
+        if hi is not None and hi < lo:
+            return
+        categories.setdefault(section, {})[re.sub(r"[^a-z0-9]+","_",label.lower()).strip("_")] = {"min_price":lo,"max_price":hi,"display":raw}
+    for line in body.splitlines():
+        line = line.strip()
+        key = line.lower().rstrip(":").strip()
+        if key in headings:
+            section = headings[key]
+            continue
+        single = re.fullmatch(r"(Tin|Cadmium)\s+([\d.+/]+)",line,re.I)
+        if single:
+            section = headings[single[1].lower()]
+            add("rate",single[2])
+            continue
+        if not section:
+            continue
+        if section == "aluminium" and re.match(r"Purja\s*\d",line,re.I):
+            for m in re.finditer(r"(Purja|Imp)\s*([\d.+/]+)",line,re.I):
+                add(m[1],m[2])
+            continue
+        if section == "stainless_steel":
+            m = re.fullmatch(r"(304|316)\s*:\s*(\d+)\s*/?\s*plate\s*cut(?:ting)?\s*(\d+)",line,re.I)
+            if m:
+                add(m[1],m[2]); add(m[1]+" plate cut",m[3]); continue
+        m = re.fullmatch(r"(.+?)\s*:?\s+(\d+(?:\.\d+)?\+?(?:/\d+(?:\.\d+)?)?)",line)
+        if m:
+            add(m[1].rstrip(":").strip(),m[2])
+    if not all(k in categories for k in ("brass","gunmetal","ahmedabad","aluminium","lead","nickel","zinc","tin","cadmium","cast_iron","stainless_steel")):
+        return None
+    return {"date":date,"time":stamp,"categories":categories}
+
+def update_delhi(old, today, cutoff):
+    previous = old.get("delhi_metal_market", {})
+    history = {(x["date"],x.get("time") or ""):x for x in previous.get("history",[]) if x["date"] >= cutoff}
+    cursor = None
+    for _ in range(60):
+        url = "https://t.me/s/allmetalsscraprates" + ("?before="+str(cursor) if cursor else "")
+        html = urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0","Cache-Control":"no-cache"}),timeout=30).read().decode()
+        dates = []
+        for post in re.findall(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>',html,re.S):
+            body = unescape(re.sub(r"<[^>]+>","",re.sub(r"<br\s*/?>","\n",post)))
+            try:
+                record = parse_delhi(body)
+            except ValueError:
+                continue
+            if record and cutoff <= record["date"] <= today.isoformat():
+                dates.append(record["date"])
+                history[(record["date"],record.get("time") or "")] = record
+        ids = [int(x) for x in re.findall(r'data-post="[^"]+/(\d+)"',html)]
+        if not ids or (cursor is not None and min(ids)>=cursor) or (dates and min(dates)<(today-timedelta(days=29)).isoformat()):
+            break
+        cursor = min(ids)
+    records = [history[k] for k in sorted(history)]
+    if not records:
+        return previous
+    result = dict(records[-1],currency="INR",history_years=5,history=records)
+    if all(previous.get(k)==v for k,v in result.items()):
+        return previous
+    result["updated_at"] = datetime.now(timezone.utc).isoformat()
+    return result
+
+
 def main():
     url = "https://t.me/s/brassb2b"
     path = Path("rates.json")
@@ -103,6 +185,13 @@ def main():
     else:
         print(f"Latest bulletin: {records[-1]['date']} {records[-1]['time']} IST")
     result = dict(records[-1],status="updated",timezone="Asia/Kolkata",currency="INR",unit="kg",units={"usd_inr":"INR per USD"},history_days=(today-datetime.fromisoformat(cutoff).date()).days+1,history_years=5,history_backfill_complete=old.get("history_backfill_complete",False) or (backfill and backfill_complete),history=records)
+    try:
+        delhi = update_delhi(old, today, cutoff)
+    except Exception as exc:
+        print(f"::warning::Delhi update failed: {type(exc).__name__}")
+        delhi = old.get("delhi_metal_market", {})
+    if delhi:
+        result["delhi_metal_market"] = delhi
     if any("brassb2b" in json.dumps(v).lower() for v in result.values()):
         raise SystemExit("Branding detected; refusing publication")
     if all(old.get(k)==v for k,v in result.items()) and set(old)==set(result)|{"updated_at"}:
