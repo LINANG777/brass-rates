@@ -135,7 +135,7 @@ def main():
         cutoff = today.replace(year=today.year-5).isoformat()
     except ValueError:
         cutoff = today.replace(year=today.year-5, day=28).isoformat()
-    backfill = not old.get("history_backfill_complete", False)
+    backfill = not old.get("history_recovery_v2_complete", False)
     scan_cutoff = cutoff if backfill else (today-timedelta(days=29)).isoformat()
     keys = ("date","time","rates","indicators","terms_and_conditions","market_source","gst_extra")
     def clean(record):
@@ -174,6 +174,8 @@ def main():
             backfill_complete = bool(dates and min(dates)<scan_cutoff) or bool(cursor and not ids)
             break
         next_cursor = min(ids)
+        if backfill:
+            print(f"Historical scan cursor: {next_cursor}; records: {len(history)}")
         if cursor is not None and next_cursor >= cursor:
             break
         cursor = next_cursor
@@ -184,7 +186,7 @@ def main():
         print(f"::warning::No complete bulletin for today; latest available date: {records[-1]['date']}")
     else:
         print(f"Latest bulletin: {records[-1]['date']} {records[-1]['time']} IST")
-    result = dict(records[-1],status="updated",timezone="Asia/Kolkata",currency="INR",unit="kg",units={"usd_inr":"INR per USD"},history_days=(today-datetime.fromisoformat(cutoff).date()).days+1,history_years=5,history_backfill_complete=old.get("history_backfill_complete",False) or (backfill and backfill_complete),history=records)
+    result = dict(records[-1],status="updated",timezone="Asia/Kolkata",currency="INR",unit="kg",units={"usd_inr":"INR per USD"},history_days=(today-datetime.fromisoformat(cutoff).date()).days+1,history_years=5,history_backfill_complete=old.get("history_backfill_complete",False) or (backfill and backfill_complete),history_recovery_v2_complete=old.get("history_recovery_v2_complete",False) or (backfill and backfill_complete),history=records)
     try:
         delhi = update_delhi(old, today, cutoff)
     except Exception as exc:
