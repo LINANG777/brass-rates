@@ -52,7 +52,7 @@ def parse(body, historical=False):
 
 def parse_delhi(body):
     body = body.replace("*", "").replace("\xa0", " ")
-    if not re.search(r"DELHI METAL MARKET RATES", body, re.I):
+    if not re.search(r"DELHI\s+METAL\s+MARKET\s+RATES", body, re.I):
         return None
     d = re.search(r"\bDate\s*:?\s*(\d{1,2}[./-]\d{1,2}[./-]\d{4})", body, re.I)
     if not d:
@@ -73,7 +73,7 @@ def parse_delhi(body):
             return
         categories.setdefault(section, {})[re.sub(r"[^a-z0-9]+","_",label.lower()).strip("_")] = {"min_price":lo,"max_price":hi,"display":raw}
     for line in body.splitlines():
-        line = line.strip()
+        line = line.strip().replace("–","-").replace("＋","+")
         key = line.lower().rstrip(":").strip()
         if key in headings:
             section = headings[key]
@@ -93,18 +93,20 @@ def parse_delhi(body):
             m = re.fullmatch(r"(304|316)\s*:\s*(\d+)\s*/?\s*plate\s*cut(?:ting)?\s*(\d+)",line,re.I)
             if m:
                 add(m[1],m[2]); add(m[1]+" plate cut",m[3]); continue
-        m = re.fullmatch(r"(.+?)\s*:?\s+(\d+(?:\.\d+)?\+?(?:/\d+(?:\.\d+)?)?)",line)
+        m = re.fullmatch(r"(.+?)(?:\s*:\s*|\s+)(\d+(?:\.\d+)?\s*\+?(?:\s*/\s*\d+(?:\.\d+)?)?)",line)
         if m:
-            add(m[1].rstrip(":").strip(),m[2])
-    if not all(k in categories for k in ("brass","gunmetal","ahmedabad","aluminium","lead","nickel","zinc","tin","cadmium","cast_iron","stainless_steel")):
+            add(m[1].rstrip(":").strip(),re.sub(r"\s+","",m[2]))
+    if "brass" not in categories or len(categories) < 3:
+        print(f"Delhi bulletin rejected {date}: categories {list(categories)}")
         return None
+    print(f"Delhi bulletin accepted {date}: categories {list(categories)}")
     return {"date":date,"time":stamp,"categories":categories}
 
 def update_delhi(old, today, cutoff):
     previous = old.get("delhi_metal_market", {})
     history = {(x["date"],x.get("time") or ""):x for x in previous.get("history",[]) if x["date"] >= cutoff}
     cursor = None
-    for _ in range(60):
+    for _ in range(2500 if not previous else 60):
         url = "https://t.me/s/allmetalsscraprates" + ("?before="+str(cursor) if cursor else "")
         html = urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0","Cache-Control":"no-cache"}),timeout=30).read().decode()
         dates = []
@@ -118,10 +120,11 @@ def update_delhi(old, today, cutoff):
                 dates.append(record["date"])
                 history[(record["date"],record.get("time") or "")] = record
         ids = [int(x) for x in re.findall(r'data-post="[^"]+/(\d+)"',html)]
-        if not ids or (cursor is not None and min(ids)>=cursor) or (dates and min(dates)<(today-timedelta(days=29)).isoformat()):
+        if not ids or (cursor is not None and min(ids)>=cursor) or (dates and min(dates)<(cutoff if not previous else (today-timedelta(days=29)).isoformat())):
             break
         cursor = min(ids)
     records = [history[k] for k in sorted(history)]
+    print(f"Delhi records collected: {len(records)}")
     if not records:
         return previous
     result = dict(records[-1],currency="INR",history_years=5,history=records)
@@ -198,7 +201,7 @@ def main():
         print(f"::warning::No complete bulletin for today; latest available date: {records[-1]['date']}")
     else:
         print(f"Latest bulletin: {records[-1]['date']} {records[-1]['time']} IST")
-    result = dict(records[-1],status="updated",timezone="Asia/Kolkata",currency="INR",unit="kg",units={"usd_inr":"INR per USD"},history_days=(today-datetime.fromisoformat(cutoff).date()).days+1,history_years=5,history_backfill_complete=old.get("history_backfill_complete",False) or (backfill and backfill_complete),history_recovery_v2_complete=old.get("history_recovery_v2_complete",False) or (backfill and backfill_complete),history=records)
+    result = dict(records[-1],status="updated",timezone="Asia/Kolkata",currency="INR",unit="kg",units={"usd_inr":"INR per USD"},history_days=(today-datetime.fromisoformat(cutoff).date()).days+1,history_years=5,history_backfill_complete=old.get("history_backfill_complete",False) or (backfill and backfill_complete),history_recovery_v2_complete=old.get("history_recovery_v2_complete",False) or (backfill and backfill_complete),history_recovery_v3_complete=old.get("history_recovery_v3_complete",False) or (backfill and backfill_complete),history=records)
     try:
         delhi = update_delhi(old, today, cutoff)
     except Exception as exc:
