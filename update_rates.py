@@ -61,11 +61,13 @@ def main():
         cutoff = today.replace(year=today.year-5, day=28).isoformat()
     backfill = not old.get("history_recovery_v3_complete", False)
     scan_cutoff = cutoff if backfill else (today-timedelta(days=29)).isoformat()
-    keys = ("date","time","rates","indicators","terms_and_conditions","market_source","gst_extra")
+    keys = ("date","time","rates","indicators","terms_and_conditions","market_source","gst_extra","price_ranges","historical_grade_note")
     def clean(record):
         return {k:record[k] for k in keys if k in record}
     history = {}
-    for record in old.get("history", []) + [old]:
+    archive = Path("jamnagar_history.json")
+    imported = json.loads(archive.read_text()) if archive.exists() else []
+    for record in imported + old.get("history", []) + [old]:
         if record.get("date") and record.get("time") and all(k in record.get("rates",{}) for k in ("honey_gulf","honey_europe_uk","brass_vilayati_local")):
             history[(record["date"],record["time"])] = clean(record)
     cursor = None
@@ -102,7 +104,7 @@ def main():
             if cutoff <= new["date"] <= today.isoformat():
                 key = (new["date"],new["time"])
                 if key not in history or len(new["rates"]) >= len(history[key]["rates"]):
-                    history[key] = clean(new)
+                    history[key] = {**history.get(key, {}), **clean(new)}
         ids = [int(x) for x in re.findall(r'data-post="[^"]+/(\d+)"',html)]
         if not ids or (dates and min(dates)<scan_cutoff):
             backfill_complete = bool(dates and min(dates)<scan_cutoff) or bool(cursor and not ids)
