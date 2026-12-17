@@ -12,7 +12,7 @@ def parse(body, historical=False):
     if not date or not time:
         raise ValueError("Missing bulletin date/time")
     stamp = datetime.strptime(".".join(date.groups())+" "+time[1]+" "+time[2].upper(), "%d.%m.%Y %I:%M %p")
-    sections = re.split(r"(?im)^\s*📌\s*(?:Delhi|MCX)\b[^\n]*", body)
+    sections = re.split(r"(?im)^\s*(?:📌\s*)?(?:Delhi|MCX)\b[^\n]*", body)
     if len(sections) != 3 and not historical:
         raise ValueError("Missing Delhi or MCX")
     rates, indicators = {}, {}
@@ -106,7 +106,7 @@ def update_delhi(old, today, cutoff):
     previous = old.get("delhi_metal_market", {})
     history = {(x["date"],x.get("time") or ""):x for x in previous.get("history",[]) if x["date"] >= cutoff}
     cursor = None
-    for _ in range(2500 if not previous else 60):
+    for _ in range(10 if not previous else 10):
         url = "https://t.me/s/allmetalsscraprates" + ("?before="+str(cursor) if cursor else "")
         html = urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0","Cache-Control":"no-cache"}),timeout=30).read().decode()
         dates = []
@@ -173,17 +173,20 @@ def main():
             except ValueError as exc:
                 try:
                     new = parse(body, historical=True)
-                    if new["date"] >= "2026-05-05":
-                        raise ValueError("Incomplete current-format bulletin")
+                    if new["date"] >= "2026-05-05" and not all(k in new["rates"] for k in ("honey_gulf","honey_europe_uk","brass_vilayati_local")):
+                        raise ValueError("Incomplete Jamnagar bulletin")
                 except ValueError:
                     new = None
                 if new is None:
                     if re.search(r"Brass\s+Vil|Honey\s+Gulf", body, re.I):
                         print(f"::warning::Bulletin parse failed: {exc}")
                     continue
+            print(f"Accepted Jamnagar bulletin: {new['date']} {new['time']} ({len(new['rates'])} rates)")
             dates.append(new["date"])
             if cutoff <= new["date"] <= today.isoformat():
-                history[(new["date"],new["time"])] = clean(new)
+                key = (new["date"],new["time"])
+                if key not in history or len(new["rates"]) >= len(history[key]["rates"]):
+                    history[key] = clean(new)
         ids = [int(x) for x in re.findall(r'data-post="[^"]+/(\d+)"',html)]
         if not ids or (dates and min(dates)<scan_cutoff):
             backfill_complete = bool(dates and min(dates)<scan_cutoff) or bool(cursor and not ids)
