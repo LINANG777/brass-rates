@@ -12,6 +12,7 @@ on:
     paths:
       - '.github/workflows/update.yml'
       - 'update_rates.py'
+      - 'jamnagar_history.json'
 permissions:
   contents: write
   pages: write
