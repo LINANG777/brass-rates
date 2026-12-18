@@ -49,44 +49,6 @@
   "history_recovery_v3_complete": true,
   "history": [
     {
-      "date": "2021-12-18",
-      "time": "10:30",
-      "rates": {
-        "honey_gulf": 475,
-        "honey_europe_uk": 480,
-        "zinc_plant_pass": 245,
-        "zinc_99_95": 285,
-        "delhi_honey": 483,
-        "delhi_local": 470,
-        "copper_armature": 704,
-        "mcx_copper": 741.55,
-        "mcx_zinc": 282.25,
-        "usd_inr": 76.08,
-        "brass_vilayati_local": 450
-      },
-      "indicators": {
-        "honey_gulf": "-",
-        "honey_europe_uk": "-",
-        "zinc_plant_pass": "~247",
-        "zinc_99_95": "+/-",
-        "delhi_honey": "",
-        "delhi_local": "",
-        "copper_armature": "",
-        "mcx_copper": "⬆️",
-        "mcx_zinc": "⬇️",
-        "usd_inr": "⬇️",
-        "brass_vilayati_local": "-"
-      },
-      "gst_extra": true,
-      "price_ranges": {
-        "zinc_plant_pass": {
-          "min": 245,
-          "max": 247
-        }
-      },
-      "historical_grade_note": "Original bulletin labels Vilayati without specifying local grade."
-    },
-    {
       "date": "2021-12-20",
       "time": "10:30",
       "rates": {
@@ -40649,5 +40611,5 @@
       "gst_extra": true
     }
   ],
-  "updated_at": "2026-12-17T20:12:27.942106+00:00"
+  "updated_at": "2026-12-18T18:33:03.327679+00:00"
 }
