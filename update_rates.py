@@ -13,13 +13,12 @@ def parse(body, historical=False):
         raise ValueError("Missing bulletin date/time")
     stamp = datetime.strptime(".".join(date.groups())+" "+time[1]+" "+time[2].upper(), "%d.%m.%Y %I:%M %p")
     sections = re.split(r"(?im)^\s*(?:📌\s*)?(?:Delhi|MCX)\b[^\n]*", body)
-    if len(sections) != 3 and not historical:
-        raise ValueError("Missing Delhi or MCX")
+    
     rates, indicators = {}, {}
     def get(key, pattern, section):
         m = re.search(r"(?im)^\s*"+pattern+r"\s*:\s*([\d,]+(?:\.\d+)?)([^\n]*)", section)
         if not m:
-            if historical:
+            if historical or key not in ("honey_gulf","honey_europe_uk","brass_vilayati_local"):
                 return
             raise ValueError("Missing "+key)
         value = float(m[1].replace(",", ""))
@@ -29,13 +28,13 @@ def parse(body, historical=False):
         indicators[key] = m[2].strip()
     for key, pattern in {
         "honey_gulf":r"Honey\s+Gulf\.?",
-        "honey_europe_uk":r"Honey\s+Europe\s*/\s*U\.?K\.?",
-        "brass_vilayati_local":r"Brass\s+Vil[a-z]+\.?\s*\(Local\)",
+        "honey_europe_uk":r"Honey\s+Europe\s*(?:[/&-]\s*)?U\.?\s*K\.?",
+        "brass_vilayati_local":r"Brass\s+Vil[a-z]+\.?\s*(?:\(\s*Local\s*\)|Local)\.?",
         "zinc_plant_pass":r"Plant\s+Pass",
         "zinc_99_95":r"Zinc\s+99\.95"
     }.items():
         get(key, pattern, sections[0])
-    if not historical or len(sections) == 3:
+    if len(sections) == 3:
         for key, pattern in {"delhi_honey":"Honey","delhi_local":"Local","copper_armature":"Armature"}.items():
             get(key, pattern, sections[1])
         for key, pattern in {"mcx_copper":"Copper","mcx_zinc":"Zinc","usd_inr":r"(?:💰\s*)?\$\s*/\s*₹"}.items():
@@ -44,8 +43,7 @@ def parse(body, historical=False):
     terms = [line.strip().lstrip("#").strip() for line in disclaimer[1].splitlines() if line.strip()] if disclaimer else []
     if not all(k in rates for k in ("honey_gulf","honey_europe_uk","brass_vilayati_local")):
         raise ValueError("Missing Jamnagar brass rates")
-    if not historical and (not terms or not re.search(r"GST\s+Extra", body, re.I)):
-        raise ValueError("Missing GST or disclaimer")
+    
     source = re.search(r"(?im)^\s*Source\s*:\s*([^\n]+)", body)
     return dict(status="updated",date=stamp.date().isoformat(),time=stamp.strftime("%H:%M"),timezone="Asia/Kolkata",currency="INR",unit="kg",gst_extra=bool(re.search(r"GST\s+Extra",body,re.I)) if not historical else (True if re.search(r"GST\s+Extra",body,re.I) else None),rates=rates,indicators=indicators,units={"usd_inr":"INR per USD"},market_source=source[1].strip() if source else None,terms_and_conditions=[re.sub(r"(?i)brass\s*b2b(?:\s+rate\s+bulletin)?", "", t).strip() for t in terms])
 
@@ -73,7 +71,7 @@ def main():
     cursor = None
     backfill_complete = False
     for _ in range(2500 if backfill else 60):
-        page = url + ("?before="+str(cursor) if cursor else "")
+        page = url + ("?before="+str(cursor)+"&" if cursor else "?") + "_="+str(int(time.time()))
         for attempt in range(3):
             try:
                 html = urlopen(Request(page, headers={"User-Agent":"Mozilla/5.0", "Cache-Control":"no-cache"}), timeout=30).read().decode()
