@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "time": "10:30",
   "rates": {
     "honey_gulf": 790.0,
@@ -7,12 +7,12 @@
     "brass_vilayati_local": 745.0,
     "zinc_plant_pass": 344.0,
     "zinc_99_95": 370.0,
-    "delhi_honey": 765.0,
-    "delhi_local": 720.0,
+    "delhi_honey": 770.0,
+    "delhi_local": 725.0,
     "copper_armature": 1077.0,
-    "mcx_copper": 1157.25,
-    "mcx_zinc": 356.5,
-    "usd_inr": 92.35
+    "mcx_copper": 1147.0,
+    "mcx_zinc": 355.5,
+    "usd_inr": 92.5
   },
   "indicators": {
     "honey_gulf": "-",
@@ -20,12 +20,12 @@
     "brass_vilayati_local": "-",
     "zinc_plant_pass": "+/ -",
     "zinc_99_95": "+/ -",
-    "delhi_honey": "↔️",
-    "delhi_local": "↔️",
-    "copper_armature": "⬆️",
-    "mcx_copper": "⬆️",
-    "mcx_zinc": "⬆️",
-    "usd_inr": "↔️"
+    "delhi_honey": "⬆️",
+    "delhi_local": "⬆️",
+    "copper_armature": "↔️",
+    "mcx_copper": "⬇️",
+    "mcx_zinc": "⬇️",
+    "usd_inr": "⬆️"
   },
   "terms_and_conditions": [
     "The above prices are for  reference only.",
@@ -40647,7 +40647,45 @@
       ],
       "market_source": "Market hub",
       "gst_extra": true
+    },
+    {
+      "date": "2026-12-22",
+      "time": "10:30",
+      "rates": {
+        "honey_gulf": 790.0,
+        "honey_europe_uk": 795.0,
+        "brass_vilayati_local": 745.0,
+        "zinc_plant_pass": 344.0,
+        "zinc_99_95": 370.0,
+        "delhi_honey": 770.0,
+        "delhi_local": 725.0,
+        "copper_armature": 1077.0,
+        "mcx_copper": 1147.0,
+        "mcx_zinc": 355.5,
+        "usd_inr": 92.5
+      },
+      "indicators": {
+        "honey_gulf": "-",
+        "honey_europe_uk": "-",
+        "brass_vilayati_local": "-",
+        "zinc_plant_pass": "+/ -",
+        "zinc_99_95": "+/ -",
+        "delhi_honey": "⬆️",
+        "delhi_local": "⬆️",
+        "copper_armature": "↔️",
+        "mcx_copper": "⬇️",
+        "mcx_zinc": "⬇️",
+        "usd_inr": "⬆️"
+      },
+      "terms_and_conditions": [
+        "The above prices are for  reference only.",
+        "The above information is obtained from the 'Rate Committee' and market source.",
+        "This is not a buy/sell advise, Actual Prices may vary on  Quality, Quantity , Payment terms,demand and supply.",
+        "LME (Source Investing.com) and MCX (Source Moneycontrol.com) data are not Live."
+      ],
+      "market_source": "Market hub",
+      "gst_extra": true
     }
   ],
-  "updated_at": "2026-12-21T23:23:01.509894+00:00"
+  "updated_at": "2026-12-22T12:07:55.100084+00:00"
 }
